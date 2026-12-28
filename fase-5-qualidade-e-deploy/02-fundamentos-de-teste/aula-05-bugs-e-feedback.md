@@ -3,8 +3,6 @@
 > Fase 5 · Fundamentos de Teste para Front-end · Prof. João Carvalho · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682312&c=17780) · [Código](https://github.com/FIAP/fiap-sneakers-store)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Bug bem descrito é corrigido mais rápido; monitoramento encontra o que ninguém relatou.
@@ -68,6 +66,13 @@ Sentry.init({
 - Alerta para erro novo ou aumento repentino, não para cada ocorrência.
 
 > **Atenção:** gravação de sessão pode capturar dados pessoais. Oculte campos, explique na política de privacidade e peça consentimento quando necessário (LGPD).
+
+## Nos vídeos: instalar as ferramentas
+
+- **Sentry:** o assistente configura o projeto. Para conferir, o professor põe um botão que lança um erro e vê a ocorrência chegar em segundos. Remova o botão depois.
+- **Feedback Fish:** um componente em volta de um botão. A pessoa escolhe o tipo, escreve e pode enviar a captura da tela. Bom no carrinho e no pagamento.
+
+> **Atenção:** o pacote pede outra versão do React e o vídeo instala com `--force`. Isso ignora um aviso de incompatibilidade. Prefira a instalação por script ou uma versão compatível.
 
 ## Desafio do módulo (não vale nota)
 

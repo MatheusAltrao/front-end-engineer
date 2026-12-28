@@ -3,8 +3,6 @@
 > Fase 3 · Fundamentos de Dart e Introdução ao Flutter · Prof. Filipe · 5 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622403&c=16751)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Classes juntam dados e regras; prefira composição e interfaces a árvores profundas de herança.
@@ -67,6 +65,44 @@ void main() {
 > **Correções:**
 > - O texto cria getter e setter que só repassam o valor. Isso não protege nada e o próprio guia do Dart desaconselha. Use o campo direto e crie método quando houver **regra**.
 > - `print('Preço: R$ $preco')` dá problema: `$` inicia interpolação. Escreva `R\$`.
+
+## Exercício dos vídeos: loja
+
+`Loja` tem pedidos; `Pedido` tem um cliente e produtos; `Livro` é um produto com autor.
+
+```dart
+class Produto {
+  const Produto({required this.id, required this.nome, required this.precoCentavos});
+  final int id;
+  final String nome;
+  final int precoCentavos;
+}
+
+class Livro extends Produto {
+  const Livro({
+    required super.id,
+    required super.nome,
+    required super.precoCentavos,
+    required this.autor,
+  });
+  final String autor;
+}
+
+class Pedido {
+  Pedido({required this.cliente, required List<Produto> itens})
+      : itens = List.unmodifiable(itens);
+  final String cliente;
+  final List<Produto> itens;
+
+  int get totalCentavos => itens.fold(0, (soma, p) => soma + p.precoCentavos);
+}
+```
+
+- Um `Livro` entra na lista de produtos porque **é** um produto.
+- `super.id` no construtor substitui a repetição do vídeo.
+- `fold` faz o papel do `for` com acumulador. No vídeo, o erro inicial foi usar `=` no lugar de `+=`: sobrava só o último preço.
+- Dinheiro em centavos evita arredondamento de `double`.
+- Deixe o `print` fora das classes: quem mostra é a tela.
 
 ## Para revisar
 

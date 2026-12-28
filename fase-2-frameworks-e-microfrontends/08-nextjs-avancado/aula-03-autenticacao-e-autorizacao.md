@@ -3,8 +3,6 @@
 > Fase 2 · Next.js Avançado · Prof. Gustavo Lima · 2 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613085&c=16562) · [Código](https://github.com/GustavoLima93/demo-nextjs-with-app-router)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Identifique com um cookie seguro e confira a permissão **perto do dado**, em cada acesso.
@@ -89,6 +87,20 @@ Evite checar só no `layout`: ele não executa de novo a cada navegação entre 
 ## Biblioteca
 
 Os vídeos usam **Better Auth**; o texto cita NextAuth.js (Auth.js). Em produção, prefira uma biblioteca mantida a escrever tudo do zero.
+
+## No fim dos vídeos: formulário e Better Auth
+
+- `useActionState` devolve o estado (com os erros por campo) e a ação para o `<form>`.
+- `formData.get('name')` depende do atributo `name` do campo.
+- `useRouter` vem de `next/navigation`. O de `next/router` é do Pages Router e causou o erro do vídeo.
+- Na página, a sessão é lida no servidor; sem ela, `redirect('/login')`.
+
+**Dois erros úteis:**
+
+1. O Zod aceitava 6 caracteres e o Better Auth exige 8 por padrão. A biblioteca lançou erro e derrubou a tela. Use a **mesma regra** e trate a exceção.
+2. `name` foi declarado como campo adicional, mas já existe no modelo de usuário. O cadastro falhava dizendo que ele era obrigatório.
+
+> **Complemento:** o vídeo redireciona com `useEffect` depois do sucesso. É mais simples chamar `redirect('/')` na própria action, **fora** do `try/catch`, porque ele funciona lançando uma exceção.
 
 ## Para revisar
 

@@ -3,8 +3,6 @@
 > Fase 4 · Aplicações Mobile com Arquiteturas Modernas · Prof. Dan Vitoriano · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648000&c=17474) · [Código](https://github.com/FIAP/flutter_clean_architecture_application)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Meça em aparelho real no modo *profile* e reduza o que é reconstruído e desenhado a cada quadro.
@@ -51,6 +49,48 @@ No VS Code: `Dart: Open DevTools`.
 ## React Native
 
 As mesmas ideias: `FlatList`, `memo` com critério e Reanimated. Veja [Performance em React Native](../../fase-3-mobile-e-web-avancado/02-react-native/aula-01-performance.md).
+
+## Listas e chaves
+
+- `ListView.builder` cria só o que aparece. O exemplo é uma busca com 773 livros.
+- `Key` identifica o item quando a lista muda. É obrigatória no `Dismissible` (arrastar para remover).
+- `const` diz que aquele trecho não muda; o editor sugere onde colocar.
+
+> **Correção:** `ListView.builder` evita **desenhar** tudo, mas a resposta da API já veio inteira. Para muitos itens, pagine também no servidor.
+
+## Como o Flutter desenha
+
+Toque → animação → **build** → **layout** → **paint** → composição → GPU. O `build` barato e a pintura pequena são o que está no seu controle.
+
+## Tamanho do app
+
+`--analyze-size` gera um JSON para abrir em *DevTools → App size*. A aba **Diff** compara duas versões e mostra o que cresceu.
+
+## Nova arquitetura do React Native
+
+| Peça | Papel |
+|---|---|
+| JSI | JavaScript chama o nativo direto, sem mandar JSON pela *bridge* |
+| Fabric | Desenha a interface |
+| TurboModules | Módulos nativos carregados quando usados |
+| Codegen | Gera a ligação tipada **durante o build** |
+
+> **Atualização:** o vídeo trata como novidade opcional. Ela é padrão desde a versão 0.76 (2024), e as versões recentes não permitem mais desligá-la. Confira bibliotecas antigas no [React Native Directory](https://reactnative.directory/).
+
+> **Correção:** a versão 0.x não significa que o React Native seja experimental. É usado em produção por grandes empresas há anos.
+
+## Outras opções
+
+| Tipo | Exemplos | Como funciona |
+|---|---|---|
+| Multiplataforma | Flutter, React Native | Interface própria ou nativa |
+| Kotlin Multiplatform | Android + iOS | Compartilha lógica; com Compose, também a tela |
+| Híbrido | Ionic + Capacitor | Site dentro de uma WebView |
+| PWA | Site instalável | Navegador, sem loja |
+
+**Flock** é um *fork* do Flutter criado pela comunidade em 2024.
+
+> **Correção:** o Capacitor não é específico para PWA. Ele empacota o site como app nativo e dá acesso ao aparelho, no lugar do Cordova.
 
 ## Leitura indicada (não resumida)
 

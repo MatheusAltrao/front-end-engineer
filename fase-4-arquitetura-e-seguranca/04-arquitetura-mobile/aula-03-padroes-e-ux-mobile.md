@@ -3,8 +3,6 @@
 > Fase 4 · Aplicações Mobile com Arquiteturas Modernas · Prof. Dan Vitoriano · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647999&c=17474) · [Código](https://github.com/FIAP/flutter_clean_architecture_application)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Use padrões de código que já estão no projeto e respeite os hábitos de cada plataforma.
@@ -46,6 +44,33 @@ No Flutter, construtores `.adaptive` (como `Switch.adaptive`) mudam conforme o s
 - Permita **desfazer** em vez de pedir confirmação para tudo.
 
 A marca pode ser igual nas duas plataformas; os **gestos e hábitos** devem seguir cada uma. O Nubank é citado como exemplo de app grande em Flutter.
+
+## Navegação
+
+| Padrão | Quando |
+|---|---|
+| Abas | De 3 a 5 áreas principais |
+| *Springboard* (grade) | Poucas categorias, como a tela inicial da loja |
+| Lista | Muitos itens iguais |
+| Menu lateral | Itens secundários |
+| Metáfora | Controles próprios, como o termostato em casa inteligente |
+
+**Dentro da tela:** carrossel, lista que expande e apresentação inicial (até 3 telas, só na primeira vez).
+
+- Animação deve **explicar** algo, em cerca de 0,3 segundo. Respeite quem pediu menos movimento no sistema.
+- Menu escondido é menos usado. O essencial fica à vista.
+- Dribbble é bom para inspiração, mas muitas ideias de lá não foram testadas com pessoas.
+
+O professor indica o livro *Mobile Design Pattern Gallery*, de Theresa Neil (2012).
+
+## Interface definida pelo servidor
+
+O servidor manda um JSON que descreve a tela, e o app monta com componentes que já conhece. Nubank e Airbnb usam.
+
+- **Ganha:** muda a tela sem publicar nova versão.
+- **Custa:** contrato rígido, versões antigas do app e testes mais difíceis.
+
+O app precisa ignorar com segurança um componente que não conhece. As regras das lojas continuam valendo.
 
 ## Para revisar
 

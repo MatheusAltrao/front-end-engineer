@@ -3,8 +3,6 @@
 > Fase 5 · GitHub Actions · Prof. Gustavo Scarpim · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682342&c=17780)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Runner próprio executa os jobs na sua máquina, e a manutenção e a segurança passam a ser suas.
@@ -63,6 +61,13 @@ O runner **sai** para buscar trabalho no GitHub por HTTPS. Não é preciso abrir
 ## Limites citados
 
 Até 256 jobs por matriz, 24 horas na fila e 35 dias por execução. Eles mudam: confira na [documentação](https://docs.github.com/en/actions).
+
+## Nos vídeos: uso no dia a dia
+
+- Etiquetas (`labels`) direcionam cada job ao runner certo.
+- Execute em máquina virtual ou container isolado, com o mínimo de permissões.
+- Suspeita de invasão: remova o runner no GitHub, apague a máquina e registre outro com token novo. Troque também os segredos que ele usou.
+- Os logs dos jobs ficam na aba *Actions*; os do próprio runner, na máquina.
 
 ## Para revisar
 

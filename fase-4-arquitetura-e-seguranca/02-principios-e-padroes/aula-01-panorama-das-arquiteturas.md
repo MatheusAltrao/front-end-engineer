@@ -3,8 +3,6 @@
 > Fase 4 · Princípios e Padrões de Arquitetura em Frontend · Prof. Vinicios Neves · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647971&c=17474)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Arquitetura são as decisões **difíceis de mudar depois**; registre o porquê de cada uma.
@@ -43,6 +41,18 @@ Uma camada no servidor feita para **uma** interface. Junta chamadas, corta campo
 > **Atenção:** o texto sugere centralizar regra de negócio no BFF. Coloque ali só **adaptação para a tela**. Regra de negócio duplicada entre BFFs volta a ser o problema original.
 
 > **Complemento:** um microfrontend por microsserviço, como o texto propõe, raramente encaixa. Uma tela costuma usar vários serviços. Divida pelo que o **usuário** faz.
+
+## Micro front-ends e hexagonal
+
+**Micro front-end** aplica a ideia de microsserviços à interface: cada time publica sua parte. Decida antes:
+
+- Quem escolhe qual parte abrir em cada rota?
+- Como a sessão é compartilhada?
+- Quem cuida do design system? Se todos dependem de um pacote para publicar, a independência acaba.
+
+**Hexagonal:** a regra de negócio fica no centro. Cada entrada (tela) e cada saída (API) tem um adaptador.
+
+Aplicação simples, sem expectativa de crescer, fica bem com MVC. Conhecer as opções serve para escolher, não para usar todas.
 
 ## Para revisar
 

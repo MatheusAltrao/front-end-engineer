@@ -3,8 +3,6 @@
 > Fase 3 · Aplicações Mobile com Flutter · Prof. Filipe · 9 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622419&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-mobile-flutter)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Deixe a tela reagir ao estado do login e nunca mostre o erro técnico ao usuário.
@@ -78,6 +76,59 @@ Nos vídeos, o professor nomeia cores pela **função** (primária, fundo, erro)
 - Dado sensível local em `flutter_secure_storage`, não em `shared_preferences`.
 - Nenhuma chave privada no app.
 - App Check reduz o uso do seu Firebase por aplicações falsas.
+
+## Nos vídeos: redesenho das telas
+
+**Formulário**
+
+- `SingleChildScrollView` para o teclado não cobrir os campos.
+- `InputDecoration` com `filled`, `prefixIcon` e `OutlineInputBorder` arredondada.
+- Os dois campos eram iguais nas duas telas: viraram um componente próprio (`FiapInput`).
+- Validar antes de chamar o Firebase: e-mail, senha e confirmação iguais.
+
+> **Complemento:** o vídeo valida com variáveis e `setState` vazio. `Form` com `TextFormField` e `validator` mostra o erro **em cada campo**. E as cores repetidas em cada tela ficam melhor no `ThemeData`.
+
+**Imagem com estados**
+
+```dart
+Image.network(
+  url,
+  fit: BoxFit.cover,
+  semanticLabel: 'Foto da galeria',
+  loadingBuilder: (context, imagem, progresso) =>
+      progresso == null ? imagem : const Center(child: CircularProgressIndicator()),
+  errorBuilder: (context, erro, pilha) =>
+      const Center(child: Icon(Icons.broken_image)),
+)
+```
+
+- `Stack` + `Positioned` colocam um rótulo sobre a foto.
+- `padding` é o espaço **dentro** da caixa; `margin`, fora.
+
+**Confirmar antes de apagar**
+
+```dart
+Future<bool> confirmar(BuildContext context) async =>
+    await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Apagar a foto?'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text('Cancelar'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const Text('Apagar'),
+          ),
+        ],
+      ),
+    ) ??
+    false;
+```
+
+> **Atenção:** no vídeo, apagar tira a foto só da tela: ela continua no Firebase e volta ao reabrir. Fica como exercício chamar `ref.delete()` **antes** de remover da lista. Toque longo também é um gesto escondido: ofereça um botão visível.
 
 ## Para revisar
 

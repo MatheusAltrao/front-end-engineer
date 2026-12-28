@@ -3,8 +3,6 @@
 > Fase 3 · Aplicações Web com Flutter · Prof. Filipe · 5 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622430&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-web-flutter)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Os textos ficam em arquivos `.arb`, e o Flutter gera uma classe tipada para cada idioma.
@@ -80,6 +78,23 @@ class MeuApp extends StatelessWidget {
 Os vídeos montam também o envio para o Firebase Storage. Na web, trabalhe com `Uint8List`. Use o pacote `image_picker`, que já escolhe a versão web; não importe `image_picker_for_web` direto.
 
 > **Atenção:** a configuração do Firebase aparece no código do navegador e não é segredo. A proteção vem das [regras do Storage](../04-flutter-mobile/aula-04-camera-armazenamento-e-sensores.md#regras-do-storage).
+
+## No fim dos vídeos
+
+**Envio de imagem no navegador**
+
+- Separe **escolher** de **enviar**, com um botão para cada.
+- Erro *no default storage bucket*: faltava `storageBucket` nas opções do Firebase.
+- O nome do arquivo estava fixo e uma foto apagaria a outra.
+
+> **Correção:** o vídeo passa a usar o nome original do arquivo. Dois `foto.jpg` ainda se sobrescrevem. Gere um nome único e guarde o original à parte.
+
+**Traduções**
+
+- As chaves devem ser **iguais** em todos os `.arb`. No vídeo, uma diferença deixou um texto em inglês na tela em português.
+- Texto traduzido não pode estar em widget `const`.
+- Idioma sem suporte cai no primeiro de `supportedLocales`. Não edite os arquivos gerados: eles são refeitos.
+- O seletor é um `PopupMenuButton` na barra. Mostre cada idioma no próprio nome ("Português", "English") e guarde a escolha.
 
 ## Leitura indicada (não resumida)
 

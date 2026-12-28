@@ -5,8 +5,6 @@
 
 > Os exemplos de Dart e Flutter destas notas **não foram executados**: o SDK não estava disponível ao escrevê-las. Teste no [DartPad](https://dartpad.dev/).
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Dart é uma linguagem tipada do Google, usada no Flutter, que compila para celular, desktop e web.
@@ -65,6 +63,37 @@ double desconto(double valor, {required double porcento}) => valor * (1 - porcen
 - Desde o Dart 3, a proteção contra nulo é **obrigatória**.
 
 > **Correção:** o texto fala em "tipagem estática opcional". Hoje o Dart é estaticamente tipado: omitir o tipo só faz o compilador **deduzi-lo**. `dynamic` desliga a checagem e deve ser evitado.
+
+## Tipos na prática
+
+```dart
+void main() {
+  // Lista: ordem e repetição
+  final pares = <int>[4, 6, 6];
+  // Conjunto: sem repetição
+  final unicos = {...pares};
+  // Mapa: chave e valor, parecido com JSON
+  final pessoa = <String, dynamic>{
+    'nome': 'Felipe',
+    'conjuge': {'nome': 'Ana'},
+  };
+
+  print('$pares $unicos ${pessoa['conjuge']['nome']}'); // [4, 6, 6] {4, 6} Ana
+
+  final (texto, numero) = paridade(10);
+  print('$texto: $numero'); // par: 10
+}
+
+// Record: devolve dois valores sem criar uma classe
+(String, int) paridade(int n) => (n.isEven ? 'par' : 'ímpar', n);
+```
+
+- Interpolação (`'$nome'`) dispensa `toString()` e o `+` usados no vídeo.
+- `final` recebe valor uma vez. Para lista que não muda, use `const` ou `List.unmodifiable`.
+- `if (ativo)` basta; `if (ativo == true)` é repetição.
+- `dynamic` desliga a verificação de tipos. Converta o JSON em **classe** logo na entrada.
+
+> **Correção:** o vídeo diz que conjuntos são desordenados. O `Set` padrão do Dart **mantém a ordem de inclusão**; o que ele não faz é repetir. E records servem também para dar nome aos campos: `({String nome, int idade})`.
 
 ## Leitura indicada (não resumida)
 

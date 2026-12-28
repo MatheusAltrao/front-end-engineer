@@ -3,8 +3,6 @@
 > Fase 1 · Fundamentos Essenciais do Next.js · Prof. Gustavo
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596104&c=16369)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 O sistema de arquivos descreve não só páginas, mas também modais com URL, painéis independentes e APIs.
@@ -76,6 +74,48 @@ Roda antes da rota: redirecionar, reescrever, ajustar cabeçalhos, checar se há
 > **Atenção:** não faça dele a única barreira de autenticação. Verifique a permissão também onde os dados são lidos.
 
 > **Complemento:** no Next.js 16 o arquivo passou de `middleware.ts` para `proxy.ts`.
+
+## Nos vídeos: portal de notícias
+
+```
+app/noticias/
+  page.tsx                    /noticias
+  loading.tsx                 enquanto carrega
+  error.tsx                   erro só desta área ('use client')
+  not-found.tsx               404 próprio
+  [slug]/page.tsx             /noticias/minha-noticia
+  categoria/[slug]/page.tsx   /noticias/categoria/esportes
+app/arquivo/[...segmentos]/page.tsx    /arquivo/2025/03   (só /arquivo dá 404)
+app/busca/[[...filtros]]/page.tsx      /busca e /busca/a/b
+```
+
+```tsx
+import { notFound } from 'next/navigation'
+
+type Noticia = { titulo: string; conteudo: string }
+const noticias: Record<string, Noticia> = { teste: { titulo: 'Teste', conteudo: 'Texto' } }
+
+export default async function Pagina({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const noticia = noticias[slug]
+  if (!noticia) notFound()
+  return (
+    <article>
+      <h1>{noticia.titulo}</h1>
+      <p>{noticia.conteudo}</p>
+    </article>
+  )
+}
+```
+
+- `error.tsx` protege a **sua** parte: o erro em notícias não derruba a página inicial.
+- Pasta fixa (`categoria`) tem prioridade sobre `[slug]`. Então nenhuma notícia pode ter o slug `categoria`.
+- Relacionadas: mesma categoria, menos a atual, no máximo 3. Com banco, filtre na **consulta**.
+- `group` e `group-hover:` do Tailwind mudam um filho quando o mouse passa no cartão.
+
+O professor mede 99 em desempenho e 96 em acessibilidade no Lighthouse, por falta de contraste no rodapé. Ele mede em desenvolvimento.
+
+> **Correção:** meça com `next build && next start`. O modo de desenvolvimento não representa a produção.
 
 ## Referências
 

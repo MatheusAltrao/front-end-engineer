@@ -5,8 +5,6 @@
 
 O projeto do módulo é o **Bytebank**, um banco fictício com saldo, extrato e novas transações.
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 O Redux guarda o estado global em uma store, e só ações podem mudá-lo.
@@ -101,6 +99,14 @@ Guardar um `Date` na store gera aviso no console. Salve com `toISOString()` e co
 > **Correção sobre o `use` do React 19:** o texto cria a promessa **dentro** do componente (`use(fetchUser(id))`). Isso gera uma nova promessa a cada renderização e trava o carregamento. Crie a promessa fora, em um componente de servidor, ou use uma biblioteca com cache, e envolva com `<Suspense>`.
 
 > **Complemento:** para dados que vêm da API, prefira TanStack Query ou RTK Query. Redux não precisa guardar cópia do servidor.
+
+## No fim dos vídeos: saldo
+
+O saldo **não é estado**: é calculado das transações por um selector que usa outro selector. Um número a mais no store seria um número a mais para ficar errado.
+
+O `reduce` do array não é o *reducer* do Redux: só o nome é parecido.
+
+> **Atenção:** no vídeo, saque e transferência são guardados como valor **negativo** e somados. O exemplo desta nota guarda positivo e decide pelo tipo. Os dois funcionam; escolha **um** e não misture. Para dinheiro, prefira centavos inteiros.
 
 ## Leitura indicada (não resumida)
 

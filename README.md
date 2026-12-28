@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Limites:** os vídeos longos foram lidos por trechos selecionados, não por inteiro. Notas com o aviso "Parte final das transcrições não consultada" não cobrem o fim dos vídeos. Os links em "Leitura indicada" não foram resumidos. Os exemplos de Dart e Flutter e os comandos de nuvem não foram executados.
+**Limites:** nas transcrições longas, a primeira parte foi lida por trechos selecionados, não por inteiro. Os links em "Leitura indicada" não foram resumidos. Os exemplos de Dart e Flutter, os testes com Playwright e os comandos de nuvem não foram executados.
 
 **Progresso:** 139 de 139 conteúdos anotados.
 

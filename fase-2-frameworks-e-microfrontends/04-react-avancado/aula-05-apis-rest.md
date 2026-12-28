@@ -3,8 +3,6 @@
 > Fase 2 · React Avançado · Prof. Vinicios Neves · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?c=16562&id=613039) · [Front](https://github.com/viniciosneves/fiap-react-avancado-rest) · [Back-end](https://github.com/viniciosneves/fiap-bytebank-backend)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Concentre as chamadas HTTP em um cliente e deixe o interceptor cuidar do token.
@@ -81,6 +79,30 @@ Lições dos vídeos:
 > **Correção:** a aula sugere que HTTPS e back-end bastam para proteger o token. HTTPS protege o **tráfego**, mas qualquer script malicioso na página (XSS) lê o `sessionStorage`. Em produção, prefira cookie `HttpOnly`, `Secure` e `SameSite`, com proteção contra CSRF.
 
 > **Complemento:** no projeto real, troque `useEffect` + `useState` por TanStack Query. Ele cuida de carregamento, erro, cache e nova busca.
+
+## No fim dos vídeos: quando a API surpreende
+
+Dois erros úteis do professor:
+
+1. **400:** enviou um objeto onde a função esperava `tipo` e `valor`. A aba *Network* mostrou o que saiu.
+2. **Tela branca:** a API devolve `_id` e `createdAt`, mas o componente esperava `id` e `date`.
+
+Converta na **entrada**, em um só lugar:
+
+```ts
+type TransacaoApi = { _id: string; type: string; value: number; createdAt: string }
+
+export const paraTransacao = (t: TransacaoApi) => ({
+  id: t._id,
+  tipo: t.type,
+  valor: t.value,
+  data: new Date(t.createdAt),
+})
+```
+
+- Tela branca é erro na renderização: olhe o **console** e use um *Error Boundary*.
+- A documentação dizia que o saldo era um número; veio `{ balance }`. Confira a resposta real e valide com Zod.
+- Depois de gravar, o professor busca extrato e saldo de novo: a fonte da verdade é o servidor. Hoje o **TanStack Query** faz isso com `invalidateQueries`.
 
 ## Leitura indicada (não resumida)
 

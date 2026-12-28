@@ -3,8 +3,6 @@
 > Fase 2 · Next.js Avançado · Prof. Gustavo Lima · 2 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613087&c=16562) · [Código](https://github.com/GustavoLima93/demo-nextjs-with-app-router)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Exporte `metadata` para valores fixos e `generateMetadata` para os que dependem do conteúdo.
@@ -93,6 +91,12 @@ export default async function Image({ params }: { params: Promise<{ slug: string
 - Core Web Vitals bons e links internos.
 
 Metadado ajuda a apresentar a página; não compensa conteúdo fraco.
+
+## No fim dos vídeos: conferir
+
+Abra no navegador: `/sitemap.xml`, `/robots.txt` e a rota da imagem de compartilhamento. O Next gera todos a partir de arquivos `.ts`.
+
+O professor teve erro na imagem: `ImageResponse` aceita só **parte do CSS**. Use flexbox e estilos simples; `display: grid` não funciona, e todo elemento com mais de um filho precisa de `display: flex`.
 
 ## Desafio do módulo (não vale nota)
 

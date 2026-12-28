@@ -3,8 +3,6 @@
 > Fase 5 · Fundamentos de Teste para Front-end · Prof. João Carvalho · 6 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682311&c=17780) · [Código](https://github.com/FIAP/fiap-sneakers-store)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Teste o que é crítico, isole o que é externo e deixe cada teste começar limpo.
@@ -112,6 +110,25 @@ test('página do produto não mudou', async ({ page }) => {
 - Imagens variam entre sistemas. Gere a referência no **mesmo ambiente** do CI.
 - Use conta e banco de teste, nunca os de produção.
 - Teste que falha às vezes deve ser corrigido ou removido: ele ensina o time a ignorar falhas.
+
+## Nos vídeos: a compra completa
+
+O E2E percorre produto → tamanho e cor → carrinho → quantidade 2 → login → endereço → pagamento → "Pedido confirmado". Outro teste entra na conta e confere se há pedidos.
+
+- **Pick locator:** botão do `--ui` que sugere o melhor seletor ao clicar no elemento.
+- `data-testid` só onde há elementos parecidos, como vários preços na mesma tela.
+- `toHaveText` e `toContainText` leem o elemento. `toBe` compara valores e **não** serve para um locator.
+- Para "pelo menos um": `await expect(page.getByTestId('pedido')).not.toHaveCount(0)`.
+
+> **Atenção:** o teste de cadastro passou uma vez e depois falhou, porque o e-mail já existia. No vídeo, a solução foi trocar por login. Em um projeto, crie dados únicos ou limpe o banco:
+>
+> ```ts
+> const email = `teste+${crypto.randomUUID()}@exemplo.com`
+> ```
+
+> **Correção:** para o total, o vídeo compara com `R$ 1.699`, valor que vem do banco real. Se o preço mudar, o teste quebra. Use um banco de teste com dados fixos.
+
+Também dá para entrar uma vez, salvar a sessão com `storageState` e reaproveitar nos outros testes.
 
 ## Para revisar
 

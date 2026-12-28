@@ -5,8 +5,6 @@
 
 > Exemplos verificados no **Next.js 16**.
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 A Server Action recebe o formulário, **confere quem é e o que enviou**, grava e atualiza o cache.
@@ -112,6 +110,49 @@ O `useOptimistic` desfaz sozinho quando a ação termina. Bom para curtidas e co
 ## Nos vídeos
 
 O professor monta uma rede social com tema shadcn/ui e Server Actions de post, comentário e curtida. A parte interativa fica em um componente cliente pequeno, como o botão de curtir, e a página continua no servidor.
+
+## Nos vídeos: do dado fixo ao SQLite
+
+Os últimos vídeos trocam os dados fixos por um banco SQLite com `better-sqlite3`.
+
+| Arquivo | Papel |
+|---|---|
+| `lib/database/db.ts` | Abre o banco e cria as tabelas |
+| `lib/database/posts.ts` | Consultas |
+| `actions/posts` | Valida com Zod e chama as consultas |
+
+```ts
+// posts-db.ts
+import 'server-only'
+import Database from 'better-sqlite3'
+import path from 'node:path'
+
+const db = new Database(path.join(process.cwd(), 'forum.db'))
+db.pragma('foreign_keys = ON')
+db.exec(`CREATE TABLE IF NOT EXISTS posts (
+  id TEXT PRIMARY KEY, autor TEXT NOT NULL, texto TEXT NOT NULL,
+  likes INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL
+)`)
+
+type Linha = { id: string; autor: string; texto: string; likes: number; created_at: string }
+
+export const listar = () =>
+  db.prepare<[], Linha>('SELECT * FROM posts ORDER BY created_at DESC').all()
+
+export function criar(autor: string, texto: string) {
+  db.prepare('INSERT INTO posts (id, autor, texto, created_at) VALUES (?, ?, ?, ?)')
+    .run(crypto.randomUUID(), autor, texto, new Date().toISOString())
+}
+```
+
+- O `?` separa comando de dado e evita SQL injection. Nunca monte a consulta com o texto recebido.
+- Converta a linha do banco (`created_at`) para o formato da tela (`createdAt`).
+- Índice em `comments(post_id)` acelera a busca de comentários.
+- Erro do vídeo: `__dirname` aponta para a pasta compilada. `process.cwd()` resolveu.
+
+> **Correção:** a action recebe o autor fixo ("User Demo"). Com login, o autor vem da **sessão**, nunca do formulário.
+
+> **Atenção:** SQLite em arquivo **não funciona na Vercel**: o disco é temporário e não é compartilhado. Lá, use Postgres, Turso ou similar. E `forum.db` vai no `.gitignore`.
 
 ## Para revisar
 

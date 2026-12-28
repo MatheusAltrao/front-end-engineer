@@ -3,8 +3,6 @@
 > Fase 4 · Desenvolvimento Seguro · Prof. Gabriele · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648012&c=17474)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Exponha o mínimo, atualize sempre, automatize a configuração e teste o backup.
@@ -69,6 +67,26 @@ Não confiar em ninguém só por estar na rede interna: verificar identidade, ap
 ## Resposta a incidente
 
 Preparar, detectar, conter, eliminar, recuperar e aprender. Deixe definido **quem** decide e **como** avisar. No Brasil, a LGPD exige comunicar incidentes com risco relevante à ANPD e às pessoas afetadas.
+
+## Nuvem: responsabilidade dividida
+
+| Provedor | Você |
+|---|---|
+| Prédio, energia e acesso físico | Quem acessa e com que permissão |
+| Hardware e virtualização | Criptografia e configuração dos serviços |
+| Serviços básicos | Firewall, logs, seus dados e seu código |
+
+Quanto mais gerenciado o serviço, menos sobra para você. **Dados e acessos são sempre seus.** Um bucket aberto por engano é erro do cliente, não da nuvem.
+
+## Monitorar
+
+| Ferramenta | Para |
+|---|---|
+| ELK (Elasticsearch, Logstash, Kibana) | Reunir e pesquisar logs |
+| Prometheus + Grafana | Métricas e painéis |
+| CloudWatch, Azure Monitor | O mesmo, dentro da nuvem |
+
+Automatizar a configuração traz consistência, rapidez e menos erro humano. Nos logs, registre quem fez o quê e quando, **sem** senha, token ou dado pessoal. E crie alerta: log que ninguém lê não avisa.
 
 ## Para revisar
 

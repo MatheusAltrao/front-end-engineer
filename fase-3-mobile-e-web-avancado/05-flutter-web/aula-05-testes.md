@@ -3,8 +3,6 @@
 > Fase 3 · Aplicações Web com Flutter · Prof. Filipe · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622432&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-web-flutter)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Separe a regra em uma classe sem tela, teste-a sozinha e deixe poucos testes no navegador real.
@@ -71,6 +69,12 @@ flutter drive --driver=test_driver/integration_test.dart --target=integration_te
 O ChromeDriver precisa ter a mesma versão principal do Chrome. O texto não cita que ele deve estar rodando.
 
 Use um projeto de teste ou o emulador do Firebase, nunca a base real.
+
+## No fim dos vídeos
+
+O teste abre o app, toca no ícone de idiomas, escolhe "Português" e espera o botão "Selecionar imagem". Depois o professor muda o texto esperado para **ver o teste falhar**: bom hábito, porque teste que nunca falhou não prova nada.
+
+> **Atenção:** o teste espera 3 segundos fixos. Use `pumpAndSettle()` ou repita até o elemento aparecer. Procurar por `Key` também evita quebrar quando o texto muda, menos quando o texto é o que se quer testar.
 
 ## Leitura indicada (não resumida)
 

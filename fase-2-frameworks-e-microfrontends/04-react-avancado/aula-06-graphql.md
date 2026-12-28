@@ -3,8 +3,6 @@
 > Fase 2 · React Avançado · Prof. Vinicios Neves · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?c=16562&id=613040) · [Código](https://github.com/viniciosneves/fiap-react-avancado-graphql)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 No GraphQL, o cliente pede exatamente os campos de que precisa, em um único endereço.
@@ -95,6 +93,14 @@ Os nomes de campos são ilustrativos: confira no schema do projeto.
 - No vídeo, o login falha porque o exemplo da documentação lia `localStorage` e o projeto usava `sessionStorage`. Copiou da documentação? Confira a origem dos dados.
 
 > **Complemento de segurança:** em produção, desative o playground e limite a profundidade das consultas. Autorize por campo no servidor.
+
+## No fim dos vídeos
+
+- Antes da resposta, `data` é `undefined`: use `data?.transactions ?? []` ou mostre "carregando".
+- Converta `_id` e `createdAt` ao receber, como na [aula 5](aula-05-apis-rest.md).
+- Em `refetchQueries`, passe o **documento** importado, e não o nome em texto. Se a consulta for renomeada, o erro aparece na hora.
+
+> **Correção:** o vídeo diz que no GraphQL o verbo é sempre POST. É o comum, mas consultas também podem usar GET, o que permite cache na CDN.
 
 ## Leitura indicada (não resumida)
 

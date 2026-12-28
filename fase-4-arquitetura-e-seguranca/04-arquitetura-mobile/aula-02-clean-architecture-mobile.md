@@ -3,8 +3,6 @@
 > Fase 4 · Aplicações Mobile com Arquiteturas Modernas · Prof. Dan Vitoriano · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647998&c=17474) · [Código](https://github.com/FIAP/flutter_clean_architecture_application)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Domínio puro no centro; API e banco local são detalhes que o repositório esconde.
@@ -71,6 +69,21 @@ A tela não sabe se o dado veio da rede ou do aparelho.
 - Caso de uso que só repassa a chamada é opcional. Crie quando houver regra.
 
 > **Atenção:** o texto pede versões antigas e fixas de `sqflite` e `http`. Elas servem para acompanhar a aula; em projeto novo, use as atuais.
+
+## Nos vídeos: o que a arquitetura facilitou
+
+A API escolhida saiu do ar no meio do projeto e foi trocada pela Fake Store. Mudaram o endereço, o modelo e a conversão. As **telas quase não mudaram**: esse é o ganho.
+
+**Fluxo:** categorias (grade) → produtos (`FutureBuilder` + lista) → detalhe → favoritar → lista de favoritos (arrastar para remover).
+
+- Resultados e favoritos usam o mesmo `EntryCard`, com `isSaved` mudando o comportamento.
+- Mudou a entidade do Floor? Gere de novo: `dart run build_runner build`.
+- Cresceu? Separe por **domínio** (loja, usuário), cada um com suas regras e modelos.
+
+> **Atenção:**
+> - Mudar a tabela de um app **já publicado** exige aumentar a versão do banco e escrever uma migração. Só gerar o código derruba quem já tem o app.
+> - No vídeo, os controladores **herdam** as classes de caso de uso. Prefira **receber** o repositório no construtor: fica mais fácil testar.
+> - As categorias fixas dependem do nome exato vindo da API, inclusive o apóstrofo de `men's clothing`. Guarde a chave da API separada do texto mostrado.
 
 ## Para revisar
 

@@ -7,8 +7,6 @@
 
 O registro guarda as imagens; uma etiqueta única por commit diz exatamente o que está no ar.
 
-*Parte final das transcrições não consultada.*
-
 | Registro | Bom para |
 |---|---|
 | Docker Hub | Imagens públicas |
@@ -109,6 +107,30 @@ No Azure, `az acr login --name meuregistro` e depois `docker push`.
 - Verificação de falhas (Trivy, Docker Scout, ECR).
 - Conta de nuvem pede cartão: crie **alerta de orçamento** primeiro e apague o que não usa.
 - Nada de segredo na imagem: as camadas podem ser lidas.
+
+## Nos vídeos: ECR e ACR pela linha de comando
+
+```bash
+# AWS
+aws ecr get-login-password --region us-east-2 |
+  docker login --username AWS --password-stdin CONTA.dkr.ecr.us-east-2.amazonaws.com
+docker tag meu-app:1.0.0 CONTA.dkr.ecr.us-east-2.amazonaws.com/meu-app:1.0.0
+docker push CONTA.dkr.ecr.us-east-2.amazonaws.com/meu-app:1.0.0
+aws ecr list-images --repository-name meu-app --region us-east-2
+
+# Azure
+az login
+az acr login --name meuregistro
+docker tag meu-app:1.0.0 meuregistro.azurecr.io/meu-app:1.0.0
+docker push meuregistro.azurecr.io/meu-app:1.0.0
+```
+
+O caminho é sempre igual: **entrar → etiquetar com o endereço do registro → enviar**. O nome do registro no Azure tem de 5 a 50 letras e números, sem traço.
+
+> **Correções:**
+> - No vídeo, o ECR é chamado de *Elastic Container Service*. ECR é o **Registry** (guarda); ECS é o **Service** (executa).
+> - O vídeo ativa o usuário administrador do ACR. Com `az login` isso não é necessário: basta a permissão `AcrPush`. A senha de administrador é compartilhada e difícil de rastrear.
+> - O plano Básico do ACR **é pago**, salvo oferta de conta nova. A gratuidade do ECR também tem limite. Confira os preços.
 
 ## Para revisar
 

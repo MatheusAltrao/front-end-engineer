@@ -3,8 +3,6 @@
 > Fase 4 · Desenvolvimento Seguro · Prof. Gabriele · 2 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648009&c=17474)
 
-*Parte final das transcrições não consultada.*
-
 ## Em uma frase
 
 Valide na entrada, separe dado de comando e trate a saída conforme o lugar em que ela aparece.
@@ -70,6 +68,10 @@ Casos citados: **Equifax** (2017), por componente sem correção, com 147 milhõ
 - Segredo fora do código. Se vazou, **troque**: apagar o commit não resolve.
 - Mensagem genérica ao usuário, detalhe no log, sem dados pessoais.
 - Código simples é mais fácil de revisar.
+
+## No fim dos vídeos
+
+A aula fecha com a recomendação de proteger a transmissão dos dados (HTTPS) e a autenticação, tema da [aula 3](aula-03-autenticacao.md).
 
 ## Para revisar
 
