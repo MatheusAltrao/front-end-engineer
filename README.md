@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 39 de 139 conteúdos anotados.
+**Progresso:** 68 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -80,47 +80,47 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### React Avançado
 
-- [ ] Aula 1 - Gestão de Estado com Redux ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613035&c=16562))
-- [ ] Aula 2 - Recoil ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613036&c=16562))
-- [ ] Aula 3 - Otimizações Avançadas ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613037&c=16562))
-- [ ] Aula 4 - TypeScript e React ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613038&c=16562))
-- [ ] Aula 5 - Integração com APIs REST ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613039&c=16562))
-- [ ] Aula 6 - Integração com GraphQL ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613040&c=16562))
-- [ ] Aula 7 - Estratégias de deploy e CI/CD ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613041&c=16562))
+- [x] [Aula 1 - Gestão de Estado com Redux](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-01-redux.md)
+- [x] [Aula 2 - Recoil](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-02-recoil.md)
+- [x] [Aula 3 - Otimizações Avançadas](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-03-otimizacoes.md)
+- [x] [Aula 4 - TypeScript e React](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-04-typescript.md)
+- [x] [Aula 5 - Integração com APIs REST](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-05-apis-rest.md)
+- [x] [Aula 6 - Integração com GraphQL](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-06-graphql.md)
+- [x] [Aula 7 - Estratégias de deploy e CI/CD](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-07-deploy-e-ci-cd.md)
 
 ### Angular avançado 1
 
-- [ ] Aula 1 - Arquitetura Avançada ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613050&c=16562))
-- [ ] Aula 2 - Gerenciamento de estado [NgRx/ NgXs] ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613051&c=16562))
-- [ ] Aula 3 - Otimização de performance e configuração de PWA ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613052&c=16562))
-- [ ] Aula 4 - Teste unitário e automatizado ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613053&c=16562))
-- [ ] Aula 5 - Boas práticas de componentização ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613054&c=16562))
+- [x] [Aula 1 - Arquitetura Avançada](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-01-arquitetura.md)
+- [x] [Aula 2 - Gerenciamento de estado [NgRx/ NgXs]](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-02-gerenciamento-de-estado.md)
+- [x] [Aula 3 - Otimização de performance e configuração de PWA](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-03-performance-e-pwa.md)
+- [x] [Aula 4 - Teste unitário e automatizado](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-04-testes.md)
+- [x] [Aula 5 - Boas práticas de componentização](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-05-componentizacao.md)
 
 ### Angular avançado 2
 
-- [ ] Aula 1 - SSR com Angular Universal e Integração com APIs ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613061&c=16562))
-- [ ] Aula 2 - Arquitetura microfrontend em Angular ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613062&c=16562))
-- [ ] Aula 3 - Divisão de Microfrontend em Subapps no Angular ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613063&c=16562))
-- [ ] Aula 4 - Isolamento de CSS por Microfrontend no Angular ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613064&c=16562))
-- [ ] Aula 5 - Microfrontend no Azure com Angular ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613065&c=16562))
+- [x] [Aula 1 - SSR com Angular Universal e Integração com APIs](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-01-ssr-e-integracao-com-apis.md)
+- [x] [Aula 2 - Arquitetura microfrontend em Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-02-arquitetura-microfrontend.md)
+- [x] [Aula 3 - Divisão de Microfrontend em Subapps no Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-03-divisao-em-subapps.md)
+- [x] [Aula 4 - Isolamento de CSS por Microfrontend no Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-04-isolamento-de-css.md)
+- [x] [Aula 5 - Microfrontend no Azure com Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-05-microfrontend-no-azure.md)
 
 ### Microfrontend
 
-- [ ] Aula 1 - Arquitetura microfrontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613072&c=16562))
-- [ ] Aula 2 - Single SPA - root config ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613073&c=16562))
-- [ ] Aula 3 - Single SPA - global applications ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613074&c=16562))
-- [ ] Aula 4 - Single SPA - routing ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613075&c=16562))
-- [ ] Aula 5 - Single SPA - parcels ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613076&c=16562))
+- [x] [Aula 1 - Arquitetura microfrontend](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-01-arquitetura.md)
+- [x] [Aula 2 - Single SPA - root config](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-02-single-spa-root-config.md)
+- [x] [Aula 3 - Single SPA - global applications](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-03-single-spa-aplicacoes-globais.md)
+- [x] [Aula 4 - Single SPA - routing](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-04-single-spa-rotas.md)
+- [x] [Aula 5 - Single SPA - parcels](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-05-single-spa-parcels.md)
 
 ### Next.js Avançado e Aplicações Práticas
 
-- [ ] Aula 01 - Mutação e Manipulação de Dados ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613083&c=16562))
-- [ ] Aula 02 - API Routes no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613084&c=16562))
-- [ ] Aula 03 - Autenticação e Autorização ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613085&c=16562))
-- [ ] Aula 04 - Tratamento de Erros e Estados ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613086&c=16562))
-- [ ] Aula 05 - Metadados e SEO no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613087&c=16562))
-- [ ] Aula 06 - Deploy de Aplicações ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613088&c=16562))
-- [ ] Aula 07 - Projeto Final: Aplicação Completa ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613089&c=16562))
+- [x] [Aula 01 - Mutação e Manipulação de Dados](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-01-mutacao-de-dados.md)
+- [x] [Aula 02 - API Routes no Next.js](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-02-api-routes.md)
+- [x] [Aula 03 - Autenticação e Autorização](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-03-autenticacao-e-autorizacao.md)
+- [x] [Aula 04 - Tratamento de Erros e Estados](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-04-erros-e-estados.md)
+- [x] [Aula 05 - Metadados e SEO no Next.js](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-05-metadados-e-seo.md)
+- [x] [Aula 06 - Deploy de Aplicações](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-06-deploy.md)
+- [x] [Aula 07 - Projeto Final: Aplicação Completa](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-07-projeto-final.md)
 
 ## Fase 3 - Mobile e Web Avançado
 
