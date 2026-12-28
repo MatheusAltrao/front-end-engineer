@@ -1,247 +1,244 @@
-# Pós Tech FIAP - Front-End Engineering
+# Front-end Engineer
 
-Anotações de estudo por fase, disciplina e aula, feitas a partir das transcrições e do material escrito.
+Notas de estudo sobre front-end, do JavaScript por baixo do capô até publicar e manter um app em produção. São 133 notas curtas em 18 trilhas, em português, abertas para quem quiser estudar junto.
 
-As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
+Cada nota segue o mesmo formato:
 
-**Limites:** nas transcrições longas, a primeira parte foi lida por trechos selecionados, não por inteiro. Os links em "Leitura indicada" não foram resumidos. Os exemplos de Dart e Flutter, os testes com Playwright e os comandos de nuvem não foram executados.
+- **Em uma frase:** a ideia central, para decidir se vale ler agora.
+- **Exemplos curtos** e tabelas de comparação.
+- **Erros comuns** e o que mudou nas versões recentes.
+- **Para revisar:** perguntas para responder sem olhar.
+- **Para aprofundar:** documentação oficial e boas leituras.
 
-**Progresso:** 139 de 139 conteúdos anotados.
+## Trilhas
 
-## Onboard - Front-End Engineering
+| # | Trilha | O que tem | Notas |
+|---|---|---|---|
+| 1 | [JavaScript além do básico](#javascript-além-do-básico) | Como a linguagem funciona por baixo: assincronia, funções, objetos e memória. | 6 |
+| 2 | [TypeScript na prática](#typescript-na-prática) | Tipos que ajudam, orientação a objetos sem exagero e SOLID. | 7 |
+| 3 | [React em aplicações reais](#react-em-aplicações-reais) | Estado, desempenho, tipos, APIs e deploy. | 7 |
+| 4 | [Next.js](#nextjs) | App Router de ponta a ponta: rotas, renderização, dados, autenticação e deploy. | 15 |
+| 5 | [Angular moderno](#angular-moderno) | Standalone, signals, estado, testes e SSR. | 6 |
+| 6 | [Design System](#design-system) | Acessibilidade, tokens, Figma, governança e métricas. | 7 |
+| 7 | [Testes de front-end](#testes-de-front-end) | Escolher o tipo certo, escrever testes estáveis e aprender com os bugs. | 5 |
+| 8 | [Arquitetura de front-end](#arquitetura-de-front-end) | Padrões, Clean Architecture, reatividade, desempenho e decisões. | 12 |
+| 9 | [Microfrontends](#microfrontends) | Quando fazem sentido, federação, isolamento e Single SPA. | 9 |
+| 10 | [React Native](#react-native) | Fluidez, animações, navegação, segurança e código nativo. | 7 |
+| 11 | [Dart](#dart) | A linguagem antes do framework. | 6 |
+| 12 | [Flutter: mobile e web](#flutter-mobile-e-web) | Interfaces, estado, recursos do aparelho, publicação e web. | 12 |
+| 13 | [Arquitetura mobile](#arquitetura-mobile) | Camadas, padrões de UX, desempenho e segurança em apps. | 5 |
+| 14 | [Segurança para front-end](#segurança-para-front-end) | Do princípio ao servidor, com OWASP como guia. | 7 |
+| 15 | [Docker](#docker) | Imagens pequenas, redes, volumes e Compose. | 4 |
+| 16 | [Cloud para front-end](#cloud-para-front-end) | O necessário para publicar com segurança e sem susto na fatura. | 4 |
+| 17 | [CI/CD](#cicd) | Do primeiro workflow a imagens publicadas, com segurança. | 10 |
+| 18 | [Publicar e manter apps](#publicar-e-manter-apps) | Lojas, versões, monitoramento e evolução. | 4 |
 
-### Welcome to Front-End Engineering
+## Por onde começar
 
-- [x] [Aula de Apresentação](onboard/aula-de-apresentacao.md)
+- **Já programa e quer base sólida:** JavaScript → TypeScript → React → Testes.
+- **Quer publicar projetos de verdade:** Next.js → Docker → Cloud → CI/CD.
+- **Vai para mobile:** React Native, ou Dart → Flutter, e depois Arquitetura mobile.
+- **Quer crescer para sênior:** Arquitetura → Segurança → Design System → Microfrontends.
 
-## Fase 1 - Desenvolvimento Web
+Várias notas terminam com um **projeto prático**. Fazer um deles ensina mais do que ler cinco notas.
 
-### Welcome to Desenvolvimento Web
+## Índice completo
 
-- [x] [Desenvolvimento avançado](fase-1-desenvolvimento-web/01-boas-vindas.md)
+### JavaScript além do básico
 
-### JavaScript Avançado
+1. [Promises, async/await e event loop](01-javascript/01-promises-e-async-await.md)
+2. [Closures e programação funcional](01-javascript/02-closures-e-funcoes.md)
+3. [Protótipos, herança e módulos](01-javascript/03-prototipos-e-modulos.md)
+4. [Map, Set e decorators](01-javascript/04-map-set-e-decorators.md)
+5. [Proxy, Reflect e memória](01-javascript/05-proxy-reflect-e-memoria.md)
+6. [WebAssembly: quando vale a pena](01-javascript/06-webassembly.md)
 
-- [x] [Aula 1 - Promises e Async/Await](fase-1-desenvolvimento-web/02-javascript-avancado/aula-01-promises-e-async-await.md)
-- [x] [Aula 2 - Closures e Programação Funcional](fase-1-desenvolvimento-web/02-javascript-avancado/aula-02-closures-e-programacao-funcional.md)
-- [x] [Aula 3 - Protótipos, Herança e ES6+ Módulos](fase-1-desenvolvimento-web/02-javascript-avancado/aula-03-prototipos-heranca-e-modulos.md)
-- [x] [Aula 4 - Novas Estruturas de Dados e Decoradores](fase-1-desenvolvimento-web/02-javascript-avancado/aula-04-estruturas-de-dados-e-decorators.md)
-- [x] [Aula 5 - Proxy, Reflection e Gerenciamento de Memória](fase-1-desenvolvimento-web/02-javascript-avancado/aula-05-proxy-reflect-e-memoria.md)
-- [x] [Aula 6 - Introdução ao WebAssembly](fase-1-desenvolvimento-web/02-javascript-avancado/aula-06-introducao-ao-webassembly.md)
+### TypeScript na prática
 
-### TypeScript Avançado
+1. [Tipagem avançada](02-typescript/01-tipagem-avancada.md)
+2. [Orientação a objetos](02-typescript/02-orientacao-a-objetos.md)
+3. [Interfaces e generics](02-typescript/03-interfaces-e-generics.md)
+4. [Inversão de controle e injeção de dependência](02-typescript/04-injecao-de-dependencia.md)
+5. [SOLID com senso crítico](02-typescript/05-solid.md)
+6. [Metaprogramação com decorators](02-typescript/06-metaprogramacao.md)
+7. [Programação funcional com tipos](02-typescript/07-programacao-funcional.md)
 
-- [x] [Aula 1 - Tipagem Avançada](fase-1-desenvolvimento-web/03-typescript-avancado/aula-01-tipagem-avancada.md)
-- [x] [Aula 2 - POO (Programação Orientada a Objetos)](fase-1-desenvolvimento-web/03-typescript-avancado/aula-02-poo.md)
-- [x] [Aula 3 - Interfaces e Generics](fase-1-desenvolvimento-web/03-typescript-avancado/aula-03-interfaces-e-generics.md)
-- [x] [Aula 4 - Inversão de Controle e Injeção de Dependência](fase-1-desenvolvimento-web/03-typescript-avancado/aula-04-inversao-de-controle-e-injecao-de-dependencia.md)
-- [x] [Aula 5 - Princípios do SOLID](fase-1-desenvolvimento-web/03-typescript-avancado/aula-05-solid.md)
-- [x] [Aula 6 - Metaprogramação](fase-1-desenvolvimento-web/03-typescript-avancado/aula-06-metaprogramacao.md)
-- [x] [Aula 7 - Programação funcional em TypeScript](fase-1-desenvolvimento-web/03-typescript-avancado/aula-07-programacao-funcional.md)
+### React em aplicações reais
+
+1. [Estado global com Redux Toolkit](03-react/01-redux.md)
+2. [Estado atômico: de Recoil a Jotai](03-react/02-estado-atomico.md)
+3. [Otimizações de renderização](03-react/03-otimizacoes.md)
+4. [TypeScript com React](03-react/04-typescript-com-react.md)
+5. [Consumindo APIs REST](03-react/05-apis-rest.md)
+6. [Consumindo GraphQL](03-react/06-graphql.md)
+7. [Deploy e CI/CD com React](03-react/07-deploy-e-ci-cd.md)
+
+### Next.js
+
+1. [Next.js: o que ele resolve](04-nextjs/01-introducao.md)
+2. [Estrutura do projeto](04-nextjs/02-estrutura-do-projeto.md)
+3. [Roteamento](04-nextjs/03-roteamento.md)
+4. [Server e Client Components](04-nextjs/04-renderizacao.md)
+5. [Layouts](04-nextjs/05-layouts.md)
+6. [Estilização](04-nextjs/06-estilizacao.md)
+7. [Otimização de imagens](04-nextjs/07-imagens.md)
+8. [Busca de dados](04-nextjs/08-busca-de-dados.md)
+9. [Mutação de dados com Server Actions](04-nextjs/09-mutacao-de-dados.md)
+10. [Route Handlers](04-nextjs/10-route-handlers.md)
+11. [Autenticação e autorização](04-nextjs/11-autenticacao.md)
+12. [Erros, carregamento e vazios](04-nextjs/12-erros-e-estados.md)
+13. [Metadados e SEO](04-nextjs/13-metadados-e-seo.md)
+14. [Deploy](04-nextjs/14-deploy.md)
+15. [O compilador e o checklist de produção](04-nextjs/15-compilador.md)
+
+### Angular moderno
+
+1. [Arquitetura e carregamento sob demanda](05-angular/01-arquitetura.md)
+2. [Estado com NgRx e NGXS](05-angular/02-estado.md)
+3. [Performance e PWA](05-angular/03-performance-e-pwa.md)
+4. [Testes](05-angular/04-testes.md)
+5. [Componentização](05-angular/05-componentizacao.md)
+6. [SSR e integração com APIs](05-angular/06-ssr-e-apis.md)
 
 ### Design System
 
-- [x] [Aula 01 - Acessibilidade em Design Systems](fase-1-desenvolvimento-web/04-design-system/aula-01-acessibilidade.md)
-- [x] [Aula 02 - Design Systems para Produtos Complexos e Multiplataforma](fase-1-desenvolvimento-web/04-design-system/aula-02-produtos-complexos-e-multiplataforma.md)
-- [x] [Aula 03 - Design Systems no Figma: Criação e Gerenciamento](fase-1-desenvolvimento-web/04-design-system/aula-03-figma.md)
-- [x] [Aula 04 - Design Systems e a Colaboração entre Designers, PMs e Desenvolvedores](fase-1-desenvolvimento-web/04-design-system/aula-04-colaboracao.md)
-- [x] [Aula 05 - Documentação e Governança em Design Systems](fase-1-desenvolvimento-web/04-design-system/aula-05-documentacao-e-governanca.md)
-- [x] [Aula 06 - Medindo o Sucesso de um Design System](fase-1-desenvolvimento-web/04-design-system/aula-06-metricas.md)
-- [x] [Aula 07 - Design Tokens na Prática](fase-1-desenvolvimento-web/04-design-system/aula-07-design-tokens.md)
+1. [Acessibilidade primeiro](06-design-system/01-acessibilidade.md)
+2. [Produtos complexos e multiplataforma](06-design-system/02-multiplataforma.md)
+3. [Figma: componentes e variáveis](06-design-system/03-figma.md)
+4. [Colaboração entre design, produto e código](06-design-system/04-colaboracao.md)
+5. [Documentação e governança](06-design-system/05-governanca.md)
+6. [Medindo o sucesso](06-design-system/06-metricas.md)
+7. [Design tokens na prática](06-design-system/07-design-tokens.md)
 
-### Fundamentos Essenciais do Next.js
+### Testes de front-end
 
-- [x] [Aula 01 - Introdução ao Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-01-introducao.md)
-- [x] [Aula 02 - Configuração Inicial do Projeto](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-02-estrutura-do-projeto.md)
-- [x] [Aula 03 - Roteamento no Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-03-roteamento.md)
-- [x] [Aula 04 - Renderização no Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-04-renderizacao.md)
-- [x] [Aula 05 - Trabalhando com Layouts](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-05-layouts.md)
-- [x] [Aula 06 - Estilização de Projetos](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-06-estilizacao.md)
-- [x] [Aula 07 - Otimização de Imagens](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-07-otimizacao-de-imagens.md)
-- [x] [Aula 08 - Data Fetching no Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-08-data-fetching.md)
+1. [Por que testar, e o que testar](07-testes/01-conceitos.md)
+2. [Tipos de teste](07-testes/02-tipos-de-teste.md)
+3. [Ferramentas](07-testes/03-ferramentas.md)
+4. [Testes automatizados com Playwright](07-testes/04-testes-automatizados.md)
+5. [Bugs e feedback](07-testes/05-bugs-e-feedback.md)
 
-## Fase 2 - Frameworks e Microfrontends
+### Arquitetura de front-end
 
-### Welcome to Frameworks e Microfrontends
+1. [Panorama das arquiteturas](08-arquitetura/01-panorama.md)
+2. [Padrões de projeto](08-arquitetura/02-padroes-de-projeto.md)
+3. [Componentização e módulos](08-arquitetura/03-modulos.md)
+4. [Padrões de estado](08-arquitetura/04-gerenciamento-de-estado.md)
+5. [Arquiteturas CSS](08-arquitetura/05-arquiteturas-css.md)
+6. [Como comparar e decidir](08-arquitetura/06-comparativo.md)
+7. [Clean Architecture na web](08-arquitetura/07-clean-architecture.md)
+8. [Refatorar sem parar tudo](08-arquitetura/08-refatoracao.md)
+9. [Programação reativa](08-arquitetura/09-programacao-reativa.md)
+10. [Performance na web](08-arquitetura/10-performance.md)
+11. [Arquitetura com cloud](08-arquitetura/11-cloud.md)
+12. [GraphQL no servidor](08-arquitetura/12-graphql.md)
 
-- [x] [Frameworks e Microfrontends](fase-2-frameworks-e-microfrontends/01-boas-vindas.md)
+### Microfrontends
 
-### Docker
-
-- [x] [Aula 1 - Introdução ao Docker](fase-2-frameworks-e-microfrontends/02-docker/aula-01-introducao-ao-docker.md)
-- [x] [Aula 2 - Gerenciamento de Contêineres](fase-2-frameworks-e-microfrontends/02-docker/aula-02-gerenciamento-de-conteineres.md)
-- [x] [Aula 3 - Orquestração de Contêineres](fase-2-frameworks-e-microfrontends/02-docker/aula-03-orquestracao-com-compose.md)
-- [x] [Aula 4 - Melhores Práticas e Solução de Problemas](fase-2-frameworks-e-microfrontends/02-docker/aula-04-boas-praticas-e-problemas.md)
-
-### Desenvolvimento Frontend em Ambientes Cloud
-
-- [x] [Aula 1 - Fundamentos de Cloud para Frontend](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-01-fundamentos-de-cloud.md)
-- [x] [Aula 2 - Deploy de Aplicações Estáticas com AWS](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-02-deploy-estatico-na-aws.md)
-- [x] [Aula 3 - Aplicações em Cloud com React e Next.js](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-03-react-e-nextjs-na-cloud.md)
-- [x] [Aula 4 - Melhores Práticas e Segurança em Cloud](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-04-seguranca-e-boas-praticas.md)
-
-### React Avançado
-
-- [x] [Aula 1 - Gestão de Estado com Redux](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-01-redux.md)
-- [x] [Aula 2 - Recoil](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-02-recoil.md)
-- [x] [Aula 3 - Otimizações Avançadas](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-03-otimizacoes.md)
-- [x] [Aula 4 - TypeScript e React](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-04-typescript.md)
-- [x] [Aula 5 - Integração com APIs REST](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-05-apis-rest.md)
-- [x] [Aula 6 - Integração com GraphQL](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-06-graphql.md)
-- [x] [Aula 7 - Estratégias de deploy e CI/CD](fase-2-frameworks-e-microfrontends/04-react-avancado/aula-07-deploy-e-ci-cd.md)
-
-### Angular avançado 1
-
-- [x] [Aula 1 - Arquitetura Avançada](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-01-arquitetura.md)
-- [x] [Aula 2 - Gerenciamento de estado [NgRx/ NgXs]](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-02-gerenciamento-de-estado.md)
-- [x] [Aula 3 - Otimização de performance e configuração de PWA](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-03-performance-e-pwa.md)
-- [x] [Aula 4 - Teste unitário e automatizado](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-04-testes.md)
-- [x] [Aula 5 - Boas práticas de componentização](fase-2-frameworks-e-microfrontends/05-angular-avancado-1/aula-05-componentizacao.md)
-
-### Angular avançado 2
-
-- [x] [Aula 1 - SSR com Angular Universal e Integração com APIs](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-01-ssr-e-integracao-com-apis.md)
-- [x] [Aula 2 - Arquitetura microfrontend em Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-02-arquitetura-microfrontend.md)
-- [x] [Aula 3 - Divisão de Microfrontend em Subapps no Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-03-divisao-em-subapps.md)
-- [x] [Aula 4 - Isolamento de CSS por Microfrontend no Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-04-isolamento-de-css.md)
-- [x] [Aula 5 - Microfrontend no Azure com Angular](fase-2-frameworks-e-microfrontends/06-angular-avancado-2/aula-05-microfrontend-no-azure.md)
-
-### Microfrontend
-
-- [x] [Aula 1 - Arquitetura microfrontend](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-01-arquitetura.md)
-- [x] [Aula 2 - Single SPA - root config](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-02-single-spa-root-config.md)
-- [x] [Aula 3 - Single SPA - global applications](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-03-single-spa-aplicacoes-globais.md)
-- [x] [Aula 4 - Single SPA - routing](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-04-single-spa-rotas.md)
-- [x] [Aula 5 - Single SPA - parcels](fase-2-frameworks-e-microfrontends/07-microfrontend/aula-05-single-spa-parcels.md)
-
-### Next.js Avançado e Aplicações Práticas
-
-- [x] [Aula 01 - Mutação e Manipulação de Dados](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-01-mutacao-de-dados.md)
-- [x] [Aula 02 - API Routes no Next.js](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-02-api-routes.md)
-- [x] [Aula 03 - Autenticação e Autorização](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-03-autenticacao-e-autorizacao.md)
-- [x] [Aula 04 - Tratamento de Erros e Estados](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-04-erros-e-estados.md)
-- [x] [Aula 05 - Metadados e SEO no Next.js](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-05-metadados-e-seo.md)
-- [x] [Aula 06 - Deploy de Aplicações](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-06-deploy.md)
-- [x] [Aula 07 - Projeto Final: Aplicação Completa](fase-2-frameworks-e-microfrontends/08-nextjs-avancado/aula-07-projeto-final.md)
-
-## Fase 3 - Mobile e Web Avançado
-
-### Welcome to Mobile e Web Avançado
-
-- [x] [Mobile e Web Avançado](fase-3-mobile-e-web-avancado/01-boas-vindas.md)
+1. [Arquitetura de microfrontends](09-microfrontends/01-arquitetura.md)
+2. [Microfrontends com Angular](09-microfrontends/02-com-angular.md)
+3. [Dividir em subapps](09-microfrontends/03-subapps.md)
+4. [Isolamento de CSS](09-microfrontends/04-isolamento-de-css.md)
+5. [Publicar no Azure](09-microfrontends/05-azure.md)
+6. [Single SPA: root config](09-microfrontends/06-single-spa-root-config.md)
+7. [Single SPA: aplicações](09-microfrontends/07-single-spa-aplicacoes.md)
+8. [Single SPA: rotas e eventos](09-microfrontends/08-single-spa-rotas.md)
+9. [Single SPA: parcels e utilitários](09-microfrontends/09-single-spa-utilitarios.md)
 
 ### React Native
 
-- [x] [Aula 1 - Profiling de Performance e Otimizações Iniciais](fase-3-mobile-e-web-avancado/02-react-native/aula-01-performance.md)
-- [x] [Aula 2 - Criação de animações com Animated e Reanimated](fase-3-mobile-e-web-avancado/02-react-native/aula-02-animacoes.md)
-- [x] [Aula 3 - Avanços na Context API e gerenciamento de estado global](fase-3-mobile-e-web-avancado/02-react-native/aula-03-context-api.md)
-- [x] [Aula 4 - Configurações avançadas de navegação, deep linking e manipulação de histórico](fase-3-mobile-e-web-avancado/02-react-native/aula-04-navegacao.md)
-- [x] [Aula 5 - Práticas de segurança, autenticação biométrica e conexão com Firebase](fase-3-mobile-e-web-avancado/02-react-native/aula-05-seguranca-e-firebase.md)
-- [x] [Aula 6 - Estratégias de testes unitários com Jest e integração com Testing Library](fase-3-mobile-e-web-avancado/02-react-native/aula-06-testes.md)
-- [x] [Aula 7 - Desenvolvimento de módulos nativos, integração com APIs nativas e estratégias de navegação](fase-3-mobile-e-web-avancado/02-react-native/aula-07-modulos-nativos.md)
+1. [Medir e otimizar](10-react-native/01-performance.md)
+2. [Animações](10-react-native/02-animacoes.md)
+3. [Context e estado global](10-react-native/03-estado-global.md)
+4. [Navegação e deep linking](10-react-native/04-navegacao.md)
+5. [Segurança, biometria e Firebase](10-react-native/05-seguranca-e-firebase.md)
+6. [Testes](10-react-native/06-testes.md)
+7. [Módulos nativos](10-react-native/07-modulos-nativos.md)
 
-### Fundamentos de Dart e Introdução ao Flutter
+### Dart
 
-- [x] [Aula 1 - Introdução ao Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-01-introducao-ao-dart.md)
-- [x] [Aula 2 - Programação Orientada a Objetos com Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-02-orientacao-a-objetos.md)
-- [x] [Aula 3 - Programação assíncrona com Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-03-programacao-assincrona.md)
-- [x] [Aula 4 - Pacotes e Plugins em Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-04-pacotes-e-plugins.md)
-- [x] [Aula 5 - Implementando Requisições HTTP com Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-05-requisicoes-http.md)
-- [x] [Aula 6 - Primeiros Passos com Flutter](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-06-primeiros-passos-com-flutter.md)
+1. [Primeiros passos em Dart](11-dart/01-introducao.md)
+2. [Orientação a objetos](11-dart/02-orientacao-a-objetos.md)
+3. [Assincronia, streams e isolates](11-dart/03-assincronia.md)
+4. [Pacotes](11-dart/04-pacotes.md)
+5. [Requisições HTTP](11-dart/05-requisicoes-http.md)
+6. [Do Dart ao Flutter](11-dart/06-do-dart-ao-flutter.md)
 
-### Desenvolvimento de Aplicações Mobile com Flutter
+### Flutter: mobile e web
 
-- [x] [Aula 1 - Criando Interfaces de Usuário Atraentes para Mobile com Flutter](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-01-interfaces.md)
-- [x] [Aula 2 - Navegação e Gerenciamento de Rotas em Aplicações Mobile](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-02-navegacao.md)
-- [x] [Aula 3 - Gerenciamento de estado e Streams em Dart](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-03-estado-e-streams.md)
-- [x] [Aula 4 - Integração com camera, armazenamento e sensores no Flutter Mobile](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-04-camera-armazenamento-e-sensores.md)
-- [x] [Aula 5 - Implementando autenticação e segurança em Apps mobile Flutter](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-05-autenticacao-e-seguranca.md)
-- [x] [Aula 6 - Deploy nas Lojas de Aplicativos e Manutenção de Apps Mobile Flutter](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-06-publicacao-nas-lojas.md)
+1. [Interfaces](12-flutter/01-interfaces.md)
+2. [Navegação](12-flutter/02-navegacao.md)
+3. [Estado e streams](12-flutter/03-estado-e-streams.md)
+4. [Câmera, armazenamento e sensores](12-flutter/04-camera-armazenamento-sensores.md)
+5. [Autenticação e formulários](12-flutter/05-autenticacao.md)
+6. [Publicar e manter](12-flutter/06-publicacao.md)
+7. [Flutter na web](12-flutter/07-web-fundamentos.md)
+8. [Layouts responsivos](12-flutter/08-web-responsivo.md)
+9. [Vários idiomas](12-flutter/09-web-idiomas.md)
+10. [Temas claro e escuro](12-flutter/10-web-temas.md)
+11. [Testes](12-flutter/11-web-testes.md)
+12. [Deploy na web](12-flutter/12-web-deploy.md)
 
-### Desenvolvimento de Aplicações Web com Flutter
+### Arquitetura mobile
 
-- [x] [Aula 1 - Fundamentos do Desenvolvimento Web com Flutter](fase-3-mobile-e-web-avancado/05-flutter-web/aula-01-fundamentos.md)
-- [x] [Aula 2 - Design Responsivo e Adaptação de Layouts para Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-02-design-responsivo.md)
-- [x] [Aula 3 - Aplicando múltiplos idiomas em aplicações Flutter Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-03-multiplos-idiomas.md)
-- [x] [Aula 4 - Aplicando múltiplos temas em aplicações Flutter Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-04-multiplos-temas.md)
-- [x] [Aula 5 - Implementando testes em aplicações Flutter Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-05-testes.md)
-- [x] [Aula 6 - Deploy e Melhores Práticas para Aplicações Web Flutter](fase-3-mobile-e-web-avancado/05-flutter-web/aula-06-deploy.md)
+1. [Arquitetura em camadas](13-arquitetura-mobile/01-camadas.md)
+2. [Clean Architecture em apps](13-arquitetura-mobile/02-clean-architecture.md)
+3. [Padrões e UX mobile](13-arquitetura-mobile/03-padroes-e-ux.md)
+4. [Desempenho](13-arquitetura-mobile/04-desempenho.md)
+5. [Segurança em apps](13-arquitetura-mobile/05-seguranca.md)
 
-## Fase 4 - Arquitetura e Segurança em Desenvolvimento Web e Mobile
+### Segurança para front-end
 
-### Welcome to Arquitetura e Segurança em Desenvolvimento Web e Mobile
+1. [Princípios e criptografia](14-seguranca/01-principios.md)
+2. [Codificação segura](14-seguranca/02-codificacao-segura.md)
+3. [Autenticação e senhas](14-seguranca/03-autenticacao.md)
+4. [OWASP Top 10](14-seguranca/04-owasp-top-10.md)
+5. [Servidores](14-seguranca/05-servidores.md)
+6. [Padrões e leis](14-seguranca/06-padroes-e-leis.md)
+7. [Encontrar e corrigir falhas](14-seguranca/07-verificacao.md)
 
-- [x] [Arquitetura e Segurança em Desenvolvimento Web e Mobile](fase-4-arquitetura-e-seguranca/01-boas-vindas.md)
+### Docker
 
-### Princípios e Padrões de Arquitetura em Frontend
+1. [O que é um container](15-docker/01-introducao.md)
+2. [Imagens, volumes e redes](15-docker/02-imagens-volumes-e-redes.md)
+3. [Docker Compose](15-docker/03-compose.md)
+4. [Boas práticas](15-docker/04-boas-praticas.md)
 
-- [x] [Aula 1 - Introdução às Arquiteturas de Software: Panorama das arquiteturas de software](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-01-panorama-das-arquiteturas.md)
-- [x] [Aula 2 - Explorando Padrões de Projeto em Front-end](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-02-padroes-de-projeto.md)
-- [x] [Aula 3 - Componentização e Arquitetura Modular](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-03-componentizacao-e-modulos.md)
-- [x] [Aula 4 - State Management Patterns](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-04-gerenciamento-de-estado.md)
-- [x] [Aula 5 - Arquiteturas CSS para Aplicações Modernas](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-05-arquiteturas-css.md)
-- [x] [Aula 6 - Comparativo de Arquiteturas Frontend](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-06-comparativo.md)
+### Cloud para front-end
 
-### Arquiteturas Avançadas e Clean Architecture para Web
+1. [Fundamentos](16-cloud/01-fundamentos.md)
+2. [Site estático na AWS](16-cloud/02-site-estatico-na-aws.md)
+3. [React e Next.js na cloud](16-cloud/03-react-e-nextjs.md)
+4. [Segurança, custos e monitoramento](16-cloud/04-seguranca-e-custos.md)
 
-- [x] [Aula 1 - Aprofundamento em Clean Architecture para Web](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-01-clean-architecture.md)
-- [x] [Aula 2 - Estratégias de Refatoração para Clean Architecture](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-02-refatoracao.md)
-- [x] [Aula 3 - Introdução à Programação Reativa em Front-end](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-03-programacao-reativa.md)
-- [x] [Aula 4 - Performance e Otimização de Aplicações Web](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-04-performance.md)
-- [x] [Aula 5 - Arquitetura web com cloud](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-05-arquitetura-com-cloud.md)
-- [x] [Aula 6 - Arquiteturas Baseadas em GraphQL](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-06-graphql.md)
+### CI/CD
 
-### Desenvolvendo Aplicações Mobile com Arquiteturas Modernas
+1. [Integração e entrega contínuas](17-ci-cd/01-introducao.md)
+2. [Primeiros workflows](17-ci-cd/02-primeiros-workflows.md)
+3. [Montar um pipeline](17-ci-cd/03-pipeline-completo.md)
+4. [Branches e ambientes](17-ci-cd/04-branches-e-ambientes.md)
+5. [Segurança no pipeline](17-ci-cd/05-seguranca.md)
+6. [Monitoramento e resposta rápida](17-ci-cd/06-monitoramento.md)
+7. [GitHub Actions a fundo](17-ci-cd/07-github-actions.md)
+8. [Runners próprios](17-ci-cd/08-runners-proprios.md)
+9. [Publicar imagens Docker](17-ci-cd/09-imagens-docker.md)
+10. [Do registro à nuvem](17-ci-cd/10-deploy-na-nuvem.md)
 
-- [x] [Aula 1 - Estratégias de Arquitetura para Aplicações Multiplataforma](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-01-arquitetura-em-camadas.md)
-- [x] [Aula 2 - Clean Architecture em Aplicações Mobile Nativas e Cross-Platform](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-02-clean-architecture-mobile.md)
-- [x] [Aula 3 - Padrões de Design e UX em Mobile](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-03-padroes-e-ux-mobile.md)
-- [x] [Aula 4 - Desempenho e Otimização em Mobile](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-04-desempenho.md)
-- [x] [Aula 5 - Segurança em Aplicações Mobile](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-05-seguranca-mobile.md)
+### Publicar e manter apps
 
-### Desenvolvimento Seguro
+1. [Google Play e App Store](18-publicacao-mobile/01-lojas.md)
+2. [Versões e configurações](18-publicacao-mobile/02-versoes-e-configuracoes.md)
+3. [Monitorar depois do lançamento](18-publicacao-mobile/03-monitoramento.md)
+4. [Feedback e próximas versões](18-publicacao-mobile/04-feedback-e-iteracao.md)
 
-- [x] [Aula 1 - Princípios básicos na segurança da informação](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-01-principios.md)
-- [x] [Aula 2 - Codificação segura](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-02-codificacao-segura.md)
-- [x] [Aula 3 - Aplicando codificação segura na autenticação](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-03-autenticacao.md)
-- [x] [Aula 4 - OWASP e OWASP Top 10](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-04-owasp-top-10.md)
-- [x] [Aula 5 - Aplicando segurança nos servidores](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-05-seguranca-em-servidores.md)
-- [x] [Aula 6 - Padrões de segurança](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-06-padroes-de-seguranca.md)
-- [x] [Aula 7 - Verificando vulnerabilidade e melhorando no código](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-07-verificacao-de-vulnerabilidades.md)
+## O que ainda não foi testado
 
-## Fase 5 - Qualidade e Deploy Ágil
+Os exemplos de Dart e Flutter, os testes com Playwright e os comandos de nuvem não foram executados. Versões, preços e regras de lojas mudam: confira na fonte oficial antes de usar em produção.
 
-### Welcome to Qualidade e Deploy Ágil
+## Como contribuir
 
-- [x] [Qualidade e Deploy Ágil](fase-5-qualidade-e-deploy/01-boas-vindas.md)
+Achou um erro, um link quebrado ou algo desatualizado? Abra uma issue ou um pull request. Ajuda muito:
 
-### Fundamentos de Teste para Desenvolvimento Frontend
-
-- [x] [Aula 1 - Conceitos Básicos de Testes de Software Frontend](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-01-conceitos-basicos.md)
-- [x] [Aula 2 - Tipos de Teste em Frontend: Unitários, Integração, E2E (End-to-End)](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-02-tipos-de-teste.md)
-- [x] [Aula 3 - Ferramentas de Teste para Frontend](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-03-ferramentas.md)
-- [x] [Aula 4 - Testes Automatizados com Frameworks Modernos](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-04-testes-automatizados.md)
-- [x] [Aula 5 - Gestão de Bugs e Feedbacks no Ciclo de Desenvolvimento Frontend](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-05-bugs-e-feedback.md)
-
-### Integração Contínua e Entrega Contínua (CI/CD) para Frontend
-
-- [x] [Aula 1 - Introdução à CI/CD para Desenvolvimento Frontend](fase-5-qualidade-e-deploy/03-ci-cd/aula-01-introducao.md)
-- [x] [Aula 2 - Fundamentos de CI/CD e Integração com GitHub Actions](fase-5-qualidade-e-deploy/03-ci-cd/aula-02-github-actions.md)
-- [x] [Aula 3 - Configurando um Pipeline de CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-03-configurando-pipeline.md)
-- [x] [Aula 4 - Estratégias de Branching e Ambientes em CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-04-branching-e-ambientes.md)
-- [x] [Aula 5 - Segurança e Compliance em Pipelines de CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-05-seguranca-no-pipeline.md)
-- [x] [Aula 6 - Monitoramento e Feedback Rápido com CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-06-monitoramento.md)
-
-### Deploy de Aplicações Frontend e Mobile
-
-- [x] [Aula 1 - Deploy em Lojas de Aplicativos: Google Play e Apple App Store](fase-5-qualidade-e-deploy/04-deploy/aula-01-deploy-nas-lojas.md)
-- [x] [Aula 2 - Gerenciamento de Versões e Configurações em Deploy: SemVer e Estratégias de Configuração](fase-5-qualidade-e-deploy/04-deploy/aula-02-versoes-e-configuracoes.md)
-- [x] [Aula 3 - Monitoramento e Performance Pós-Deploy: Ferramentas e Práticas](fase-5-qualidade-e-deploy/04-deploy/aula-03-monitoramento.md)
-- [x] [Aula 4 - Feedback e Iteração Rápida após Deploy: Coleta de Feedback e Implementação de Melhorias](fase-5-qualidade-e-deploy/04-deploy/aula-04-feedback-e-iteracao.md)
-
-### GitHub Actions
-
-- [x] [Aula 1 - Introdução e Fundamentos](fase-5-qualidade-e-deploy/05-github-actions/aula-01-fundamentos.md)
-- [x] [Aula 2 - GitHub Actions em Ambientes On-Premises](fase-5-qualidade-e-deploy/05-github-actions/aula-02-ambientes-on-premises.md)
-- [x] [Aula 3 - Repositório de Imagens Docker](fase-5-qualidade-e-deploy/05-github-actions/aula-03-imagens-docker.md)
-- [x] [Aula 4 - CI/CD em Cloud](fase-5-qualidade-e-deploy/05-github-actions/aula-04-cicd-em-cloud.md)
+- indicar a fonte da correção;
+- manter as notas curtas e em linguagem simples;
+- escrever exemplos próprios, sem copiar material de terceiros.
