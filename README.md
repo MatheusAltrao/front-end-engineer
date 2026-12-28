@@ -4,19 +4,19 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 22 de 139 conteúdos anotados.
+**Progresso:** 33 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
 ### Welcome to Front-End Engineering
 
-- [ ] Aula de Apresentação ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=538386&c=14564))
+- [x] [Aula de Apresentação](onboard/aula-de-apresentacao.md)
 
 ## Fase 1 - Desenvolvimento Web
 
 ### Welcome to Desenvolvimento Web
 
-- [ ] Desenvolvimento avançado ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596042&c=16369))
+- [x] [Desenvolvimento avançado](fase-1-desenvolvimento-web/01-boas-vindas.md)
 
 ### JavaScript Avançado
 
@@ -49,25 +49,25 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### Fundamentos Essenciais do Next.js
 
-- [ ] Aula 01 - Introdução ao Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596102&c=16369))
-- [ ] Aula 02 - Configuração Inicial do Projeto ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596103&c=16369))
-- [ ] Aula 03 - Roteamento no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596104&c=16369))
-- [ ] Aula 04 - Renderização no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596105&c=16369))
-- [ ] Aula 05 - Trabalhando com Layouts ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596106&c=16369))
+- [x] [Aula 01 - Introdução ao Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-01-introducao.md)
+- [x] [Aula 02 - Configuração Inicial do Projeto](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-02-estrutura-do-projeto.md)
+- [x] [Aula 03 - Roteamento no Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-03-roteamento.md)
+- [x] [Aula 04 - Renderização no Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-04-renderizacao.md)
+- [x] [Aula 05 - Trabalhando com Layouts](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-05-layouts.md)
 - [x] [Aula 06 - Estilização de Projetos](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-06-estilizacao.md)
 - [x] [Aula 07 - Otimização de Imagens](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-07-otimizacao-de-imagens.md)
-- [ ] Aula 08 - Data Fetching no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596109&c=16369))
+- [x] [Aula 08 - Data Fetching no Next.js](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-08-data-fetching.md)
 
 ## Fase 2 - Frameworks e Microfrontends
 
 ### Welcome to Frameworks e Microfrontends
 
-- [ ] Frameworks e Microfrontends ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613014&c=16562))
+- [x] [Frameworks e Microfrontends](fase-2-frameworks-e-microfrontends/01-boas-vindas.md)
 
 ### Docker
 
-- [ ] Aula 1 - Introdução ao Docker ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613017&c=16562))
-- [ ] Aula 2 - Gerenciamento de Contêineres ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613018&c=16562))
+- [x] [Aula 1 - Introdução ao Docker](fase-2-frameworks-e-microfrontends/02-docker/aula-01-introducao-ao-docker.md)
+- [x] [Aula 2 - Gerenciamento de Contêineres](fase-2-frameworks-e-microfrontends/02-docker/aula-02-gerenciamento-de-conteineres.md)
 - [ ] Aula 3 - Orquestração de Contêineres ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613019&c=16562))
 - [ ] Aula 4 - Melhores Práticas e Solução de Problemas ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613020&c=16562))
 
