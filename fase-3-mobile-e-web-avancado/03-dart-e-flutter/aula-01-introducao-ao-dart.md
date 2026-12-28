@@ -5,6 +5,8 @@
 
 > Os exemplos de Dart e Flutter destas notas **não foram executados**: o SDK não estava disponível ao escrevê-las. Teste no [DartPad](https://dartpad.dev/).
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Dart é uma linguagem tipada do Google, usada no Flutter, que compila para celular, desktop e web.

@@ -3,6 +3,8 @@
 > Fase 4 · Aplicações Mobile com Arquiteturas Modernas · Prof. Dan Vitoriano · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648001&c=17474) · [Código](https://github.com/FIAP/flutter_clean_architecture_application)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 O aparelho não é confiável: proteja o que está nele e valide tudo no servidor.

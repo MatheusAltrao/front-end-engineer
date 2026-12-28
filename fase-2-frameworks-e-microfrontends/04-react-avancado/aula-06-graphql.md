@@ -3,6 +3,8 @@
 > Fase 2 · React Avançado · Prof. Vinicios Neves · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?c=16562&id=613040) · [Código](https://github.com/viniciosneves/fiap-react-avancado-graphql)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 No GraphQL, o cliente pede exatamente os campos de que precisa, em um único endereço.

@@ -3,6 +3,8 @@
 > Fase 2 · React Avançado · Prof. Vinicios Neves · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?c=16562&id=613039) · [Front](https://github.com/viniciosneves/fiap-react-avancado-rest) · [Back-end](https://github.com/viniciosneves/fiap-bytebank-backend)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Concentre as chamadas HTTP em um cliente e deixe o interceptor cuidar do token.

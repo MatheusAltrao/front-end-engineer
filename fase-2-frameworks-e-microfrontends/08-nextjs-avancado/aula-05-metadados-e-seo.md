@@ -3,6 +3,8 @@
 > Fase 2 · Next.js Avançado · Prof. Gustavo Lima · 2 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613087&c=16562) · [Código](https://github.com/GustavoLima93/demo-nextjs-with-app-router)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Exporte `metadata` para valores fixos e `generateMetadata` para os que dependem do conteúdo.

@@ -3,6 +3,8 @@
 > Fase 4 · Princípios e Padrões de Arquitetura em Frontend · Prof. Vinicios Neves · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647971&c=17474)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Arquitetura são as decisões **difíceis de mudar depois**; registre o porquê de cada uma.

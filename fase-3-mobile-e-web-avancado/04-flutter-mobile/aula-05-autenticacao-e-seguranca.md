@@ -3,6 +3,8 @@
 > Fase 3 · Aplicações Mobile com Flutter · Prof. Filipe · 9 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622419&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-mobile-flutter)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Deixe a tela reagir ao estado do login e nunca mostre o erro técnico ao usuário.

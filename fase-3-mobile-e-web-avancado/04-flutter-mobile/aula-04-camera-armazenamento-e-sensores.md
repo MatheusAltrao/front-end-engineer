@@ -3,6 +3,8 @@
 > Fase 3 · Aplicações Mobile com Flutter · Prof. Filipe · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622418&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-mobile-flutter)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Plugins dão acesso ao aparelho; sempre trate permissão negada, cancelamento e falha de envio.

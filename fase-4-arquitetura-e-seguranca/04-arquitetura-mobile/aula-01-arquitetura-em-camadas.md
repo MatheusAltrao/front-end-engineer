@@ -5,6 +5,8 @@
 
 > Os exemplos em Dart desta disciplina não foram executados.
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Separe tela, controle e dados desde o começo, para trocar uma parte sem reescrever as outras.

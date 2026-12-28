@@ -5,6 +5,8 @@
 
 > Exemplos verificados no **Next.js 16**.
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 A Server Action recebe o formulário, **confere quem é e o que enviou**, grava e atualiza o cache.

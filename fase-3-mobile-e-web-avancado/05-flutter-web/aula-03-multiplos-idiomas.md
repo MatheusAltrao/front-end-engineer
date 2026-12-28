@@ -3,6 +3,8 @@
 > Fase 3 · Aplicações Web com Flutter · Prof. Filipe · 5 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622430&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-web-flutter)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Os textos ficam em arquivos `.arb`, e o Flutter gera uma classe tipada para cada idioma.

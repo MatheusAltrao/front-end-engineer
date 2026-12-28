@@ -7,6 +7,8 @@ O projeto da disciplina é uma **galeria de imagens**, que cresce a cada aula.
 
 > Os exemplos de Flutter desta disciplina não foram executados.
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Monte a tela com widgets do Material, carregue só o que aparece e deixe cores e textos no tema.

@@ -3,6 +3,8 @@
 > Fase 4 · Aplicações Mobile com Arquiteturas Modernas · Prof. Dan Vitoriano · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647999&c=17474) · [Código](https://github.com/FIAP/flutter_clean_architecture_application)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Use padrões de código que já estão no projeto e respeite os hábitos de cada plataforma.

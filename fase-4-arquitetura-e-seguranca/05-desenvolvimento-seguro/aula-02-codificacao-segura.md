@@ -3,6 +3,8 @@
 > Fase 4 · Desenvolvimento Seguro · Prof. Gabriele · 2 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648009&c=17474)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Valide na entrada, separe dado de comando e trate a saída conforme o lugar em que ela aparece.

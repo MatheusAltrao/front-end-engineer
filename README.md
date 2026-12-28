@@ -1,10 +1,12 @@
 # Pós Tech FIAP - Front-End Engineering
 
-Anotações de estudo por fase, disciplina e aula, feitas a partir das transcrições, do material escrito e dos artigos de referência.
+Anotações de estudo por fase, disciplina e aula, feitas a partir das transcrições e do material escrito.
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 119 de 139 conteúdos anotados.
+**Limites:** os vídeos longos foram lidos por trechos selecionados, não por inteiro. Notas com o aviso "Parte final das transcrições não consultada" não cobrem o fim dos vídeos. Os links em "Leitura indicada" não foram resumidos. Os exemplos de Dart e Flutter e os comandos de nuvem não foram executados.
+
+**Progresso:** 139 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -211,35 +213,35 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### Welcome to Qualidade e Deploy Ágil
 
-- [ ] Qualidade e Deploy Ágil ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682305&c=17780))
+- [x] [Qualidade e Deploy Ágil](fase-5-qualidade-e-deploy/01-boas-vindas.md)
 
 ### Fundamentos de Teste para Desenvolvimento Frontend
 
-- [ ] Aula 1 - Conceitos Básicos de Testes de Software Frontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682308&c=17780))
-- [ ] Aula 2 - Tipos de Teste em Frontend: Unitários, Integração, E2E (End-to-End) ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682309&c=17780))
-- [ ] Aula 3 - Ferramentas de Teste para Frontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682310&c=17780))
-- [ ] Aula 4 - Testes Automatizados com Frameworks Modernos ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682311&c=17780))
-- [ ] Aula 5 - Gestão de Bugs e Feedbacks no Ciclo de Desenvolvimento Frontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682312&c=17780))
+- [x] [Aula 1 - Conceitos Básicos de Testes de Software Frontend](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-01-conceitos-basicos.md)
+- [x] [Aula 2 - Tipos de Teste em Frontend: Unitários, Integração, E2E (End-to-End)](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-02-tipos-de-teste.md)
+- [x] [Aula 3 - Ferramentas de Teste para Frontend](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-03-ferramentas.md)
+- [x] [Aula 4 - Testes Automatizados com Frameworks Modernos](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-04-testes-automatizados.md)
+- [x] [Aula 5 - Gestão de Bugs e Feedbacks no Ciclo de Desenvolvimento Frontend](fase-5-qualidade-e-deploy/02-fundamentos-de-teste/aula-05-bugs-e-feedback.md)
 
 ### Integração Contínua e Entrega Contínua (CI/CD) para Frontend
 
-- [ ] Aula 1 - Introdução à CI/CD para Desenvolvimento Frontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682319&c=17780))
-- [ ] Aula 2 - Fundamentos de CI/CD e Integração com GitHub Actions ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682320&c=17780))
-- [ ] Aula 3 - Configurando um Pipeline de CI/CD ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682321&c=17780))
-- [ ] Aula 4 - Estratégias de Branching e Ambientes em CI/CD ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682322&c=17780))
-- [ ] Aula 5 - Segurança e Compliance em Pipelines de CI/CD ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682323&c=17780))
-- [ ] Aula 6 - Monitoramento e Feedback Rápido com CI/CD ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682324&c=17780))
+- [x] [Aula 1 - Introdução à CI/CD para Desenvolvimento Frontend](fase-5-qualidade-e-deploy/03-ci-cd/aula-01-introducao.md)
+- [x] [Aula 2 - Fundamentos de CI/CD e Integração com GitHub Actions](fase-5-qualidade-e-deploy/03-ci-cd/aula-02-github-actions.md)
+- [x] [Aula 3 - Configurando um Pipeline de CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-03-configurando-pipeline.md)
+- [x] [Aula 4 - Estratégias de Branching e Ambientes em CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-04-branching-e-ambientes.md)
+- [x] [Aula 5 - Segurança e Compliance em Pipelines de CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-05-seguranca-no-pipeline.md)
+- [x] [Aula 6 - Monitoramento e Feedback Rápido com CI/CD](fase-5-qualidade-e-deploy/03-ci-cd/aula-06-monitoramento.md)
 
 ### Deploy de Aplicações Frontend e Mobile
 
-- [ ] Aula 1 - Deploy em Lojas de Aplicativos: Google Play e Apple App Store ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682332&c=17780))
-- [ ] Aula 2 - Gerenciamento de Versões e Configurações em Deploy: SemVer e Estratégias de Configuração ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682333&c=17780))
-- [ ] Aula 3 - Monitoramento e Performance Pós-Deploy: Ferramentas e Práticas ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682334&c=17780))
-- [ ] Aula 4 - Feedback e Iteração Rápida após Deploy: Coleta de Feedback e Implementação de Melhorias ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682335&c=17780))
+- [x] [Aula 1 - Deploy em Lojas de Aplicativos: Google Play e Apple App Store](fase-5-qualidade-e-deploy/04-deploy/aula-01-deploy-nas-lojas.md)
+- [x] [Aula 2 - Gerenciamento de Versões e Configurações em Deploy: SemVer e Estratégias de Configuração](fase-5-qualidade-e-deploy/04-deploy/aula-02-versoes-e-configuracoes.md)
+- [x] [Aula 3 - Monitoramento e Performance Pós-Deploy: Ferramentas e Práticas](fase-5-qualidade-e-deploy/04-deploy/aula-03-monitoramento.md)
+- [x] [Aula 4 - Feedback e Iteração Rápida após Deploy: Coleta de Feedback e Implementação de Melhorias](fase-5-qualidade-e-deploy/04-deploy/aula-04-feedback-e-iteracao.md)
 
 ### GitHub Actions
 
-- [ ] Aula 1 - Introdução e Fundamentos ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682341&c=17780))
-- [ ] Aula 2 - GitHub Actions em Ambientes On-Premises ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682342&c=17780))
-- [ ] Aula 3 - Repositório de Imagens Docker ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682343&c=17780))
-- [ ] Aula 4 - CI/CD em Cloud ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=682344&c=17780))
+- [x] [Aula 1 - Introdução e Fundamentos](fase-5-qualidade-e-deploy/05-github-actions/aula-01-fundamentos.md)
+- [x] [Aula 2 - GitHub Actions em Ambientes On-Premises](fase-5-qualidade-e-deploy/05-github-actions/aula-02-ambientes-on-premises.md)
+- [x] [Aula 3 - Repositório de Imagens Docker](fase-5-qualidade-e-deploy/05-github-actions/aula-03-imagens-docker.md)
+- [x] [Aula 4 - CI/CD em Cloud](fase-5-qualidade-e-deploy/05-github-actions/aula-04-cicd-em-cloud.md)

@@ -3,6 +3,8 @@
 > Fase 3 · Aplicações Mobile com Flutter · Prof. Filipe · 5 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622420&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-mobile-flutter)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Assine, teste com um grupo pequeno, publique aos poucos e acompanhe as falhas.

@@ -5,6 +5,8 @@
 
 O projeto do módulo é o **Bytebank**, um banco fictício com saldo, extrato e novas transações.
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 O Redux guarda o estado global em uma store, e só ações podem mudá-lo.

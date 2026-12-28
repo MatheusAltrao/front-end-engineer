@@ -3,6 +3,8 @@
 > Fase 3 · Aplicações Web com Flutter · Prof. Filipe · 4 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622432&c=16751) · [Código](https://github.com/fiap-pos-flutter/desenvolvimento-aplicacoes-web-flutter)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Separe a regra em uma classe sem tela, teste-a sozinha e deixe poucos testes no navegador real.

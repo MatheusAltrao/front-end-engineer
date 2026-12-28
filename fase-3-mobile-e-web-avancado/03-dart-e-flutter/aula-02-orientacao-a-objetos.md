@@ -3,6 +3,8 @@
 > Fase 3 · Fundamentos de Dart e Introdução ao Flutter · Prof. Filipe · 5 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622403&c=16751)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Classes juntam dados e regras; prefira composição e interfaces a árvores profundas de herança.

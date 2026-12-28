@@ -3,6 +3,8 @@
 > Fase 2 · Next.js Avançado · Prof. Gustavo Lima · 2 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613085&c=16562) · [Código](https://github.com/GustavoLima93/demo-nextjs-with-app-router)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Identifique com um cookie seguro e confira a permissão **perto do dado**, em cada acesso.

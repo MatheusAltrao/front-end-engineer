@@ -3,6 +3,8 @@
 > Fase 4 · Desenvolvimento Seguro · Prof. Gabriele · 3 vídeos
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648012&c=17474)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 Exponha o mínimo, atualize sempre, automatize a configuração e teste o backup.

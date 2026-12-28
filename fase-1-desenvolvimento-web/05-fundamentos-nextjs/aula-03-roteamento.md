@@ -3,6 +3,8 @@
 > Fase 1 · Fundamentos Essenciais do Next.js · Prof. Gustavo
 > [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596104&c=16369)
 
+*Parte final das transcrições não consultada.*
+
 ## Em uma frase
 
 O sistema de arquivos descreve não só páginas, mas também modais com URL, painéis independentes e APIs.
