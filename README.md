@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 68 de 139 conteúdos anotados.
+**Progresso:** 94 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -126,44 +126,44 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### Welcome to Mobile e Web Avançado
 
-- [ ] Mobile e Web Avançado ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622384&c=16751))
+- [x] [Mobile e Web Avançado](fase-3-mobile-e-web-avancado/01-boas-vindas.md)
 
 ### React Native
 
-- [ ] Aula 1 - Profiling de Performance e Otimizações Iniciais ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622387&c=16751))
-- [ ] Aula 2 - Criação de animações com Animated e Reanimated ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622388&c=16751))
-- [ ] Aula 3 - Avanços na Context API e gerenciamento de estado global ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622389&c=16751))
-- [ ] Aula 4 - Configurações avançadas de navegação, deep linking e manipulação de histórico ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622390&c=16751))
-- [ ] Aula 5 - Práticas de segurança, autenticação biométrica e conexão com Firebase ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622391&c=16751))
-- [ ] Aula 6 - Estratégias de testes unitários com Jest e integração com Testing Library ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622392&c=16751))
-- [ ] Aula 7 - Desenvolvimento de módulos nativos, integração com APIs nativas e estratégias de navegação ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622393&c=16751))
+- [x] [Aula 1 - Profiling de Performance e Otimizações Iniciais](fase-3-mobile-e-web-avancado/02-react-native/aula-01-performance.md)
+- [x] [Aula 2 - Criação de animações com Animated e Reanimated](fase-3-mobile-e-web-avancado/02-react-native/aula-02-animacoes.md)
+- [x] [Aula 3 - Avanços na Context API e gerenciamento de estado global](fase-3-mobile-e-web-avancado/02-react-native/aula-03-context-api.md)
+- [x] [Aula 4 - Configurações avançadas de navegação, deep linking e manipulação de histórico](fase-3-mobile-e-web-avancado/02-react-native/aula-04-navegacao.md)
+- [x] [Aula 5 - Práticas de segurança, autenticação biométrica e conexão com Firebase](fase-3-mobile-e-web-avancado/02-react-native/aula-05-seguranca-e-firebase.md)
+- [x] [Aula 6 - Estratégias de testes unitários com Jest e integração com Testing Library](fase-3-mobile-e-web-avancado/02-react-native/aula-06-testes.md)
+- [x] [Aula 7 - Desenvolvimento de módulos nativos, integração com APIs nativas e estratégias de navegação](fase-3-mobile-e-web-avancado/02-react-native/aula-07-modulos-nativos.md)
 
 ### Fundamentos de Dart e Introdução ao Flutter
 
-- [ ] Aula 1 - Introdução ao Dart ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622402&c=16751))
-- [ ] Aula 2 - Programação Orientada a Objetos com Dart ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622403&c=16751))
-- [ ] Aula 3 - Programação assíncrona com Dart ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622404&c=16751))
-- [ ] Aula 4 - Pacotes e Plugins em Dart ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622405&c=16751))
-- [ ] Aula 5 - Implementando Requisições HTTP com Dart ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622406&c=16751))
-- [ ] Aula 6 - Primeiros Passos com Flutter ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622407&c=16751))
+- [x] [Aula 1 - Introdução ao Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-01-introducao-ao-dart.md)
+- [x] [Aula 2 - Programação Orientada a Objetos com Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-02-orientacao-a-objetos.md)
+- [x] [Aula 3 - Programação assíncrona com Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-03-programacao-assincrona.md)
+- [x] [Aula 4 - Pacotes e Plugins em Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-04-pacotes-e-plugins.md)
+- [x] [Aula 5 - Implementando Requisições HTTP com Dart](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-05-requisicoes-http.md)
+- [x] [Aula 6 - Primeiros Passos com Flutter](fase-3-mobile-e-web-avancado/03-dart-e-flutter/aula-06-primeiros-passos-com-flutter.md)
 
 ### Desenvolvimento de Aplicações Mobile com Flutter
 
-- [ ] Aula 1 - Criando Interfaces de Usuário Atraentes para Mobile com Flutter ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622415&c=16751))
-- [ ] Aula 2 - Navegação e Gerenciamento de Rotas em Aplicações Mobile ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622416&c=16751))
-- [ ] Aula 3 - Gerenciamento de estado e Streams em Dart ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622417&c=16751))
-- [ ] Aula 4 - Integração com camera, armazenamento e sensores no Flutter Mobile ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622418&c=16751))
-- [ ] Aula 5 - Implementando autenticação e segurança em Apps mobile Flutter ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622419&c=16751))
-- [ ] Aula 6 - Deploy nas Lojas de Aplicativos e Manutenção de Apps Mobile Flutter ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622420&c=16751))
+- [x] [Aula 1 - Criando Interfaces de Usuário Atraentes para Mobile com Flutter](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-01-interfaces.md)
+- [x] [Aula 2 - Navegação e Gerenciamento de Rotas em Aplicações Mobile](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-02-navegacao.md)
+- [x] [Aula 3 - Gerenciamento de estado e Streams em Dart](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-03-estado-e-streams.md)
+- [x] [Aula 4 - Integração com camera, armazenamento e sensores no Flutter Mobile](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-04-camera-armazenamento-e-sensores.md)
+- [x] [Aula 5 - Implementando autenticação e segurança em Apps mobile Flutter](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-05-autenticacao-e-seguranca.md)
+- [x] [Aula 6 - Deploy nas Lojas de Aplicativos e Manutenção de Apps Mobile Flutter](fase-3-mobile-e-web-avancado/04-flutter-mobile/aula-06-publicacao-nas-lojas.md)
 
 ### Desenvolvimento de Aplicações Web com Flutter
 
-- [ ] Aula 1 - Fundamentos do Desenvolvimento Web com Flutter ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622428&c=16751))
-- [ ] Aula 2 - Design Responsivo e Adaptação de Layouts para Web ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622429&c=16751))
-- [ ] Aula 3 - Aplicando múltiplos idiomas em aplicações Flutter Web ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622430&c=16751))
-- [ ] Aula 4 - Aplicando múltiplos temas em aplicações Flutter Web ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622431&c=16751))
-- [ ] Aula 5 - Implementando testes em aplicações Flutter Web ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622432&c=16751))
-- [ ] Aula 6 - Deploy e Melhores Práticas para Aplicações Web Flutter ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=622433&c=16751))
+- [x] [Aula 1 - Fundamentos do Desenvolvimento Web com Flutter](fase-3-mobile-e-web-avancado/05-flutter-web/aula-01-fundamentos.md)
+- [x] [Aula 2 - Design Responsivo e Adaptação de Layouts para Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-02-design-responsivo.md)
+- [x] [Aula 3 - Aplicando múltiplos idiomas em aplicações Flutter Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-03-multiplos-idiomas.md)
+- [x] [Aula 4 - Aplicando múltiplos temas em aplicações Flutter Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-04-multiplos-temas.md)
+- [x] [Aula 5 - Implementando testes em aplicações Flutter Web](fase-3-mobile-e-web-avancado/05-flutter-web/aula-05-testes.md)
+- [x] [Aula 6 - Deploy e Melhores Práticas para Aplicações Web Flutter](fase-3-mobile-e-web-avancado/05-flutter-web/aula-06-deploy.md)
 
 ## Fase 4 - Arquitetura e Segurança em Desenvolvimento Web e Mobile
 
