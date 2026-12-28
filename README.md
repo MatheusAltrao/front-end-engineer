@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 13 de 139 conteúdos anotados.
+**Progresso:** 22 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -39,13 +39,13 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### Design System
 
-- [ ] Aula 01 - Acessibilidade em Design Systems ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596087&c=16369))
-- [ ] Aula 02 - Design Systems para Produtos Complexos e Multiplataforma ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596088&c=16369))
-- [ ] Aula 03 - Design Systems no Figma: Criação e Gerenciamento ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596089&c=16369))
-- [ ] Aula 04 - Design Systems e a Colaboração entre Designers, PMs e Desenvolvedores ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596090&c=16369))
-- [ ] Aula 05 - Documentação e Governança em Design Systems ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596091&c=16369))
-- [ ] Aula 06 - Medindo o Sucesso de um Design System ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596092&c=16369))
-- [ ] Aula 07 - Design Tokens na Prática ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596093&c=16369))
+- [x] [Aula 01 - Acessibilidade em Design Systems](fase-1-desenvolvimento-web/04-design-system/aula-01-acessibilidade.md)
+- [x] [Aula 02 - Design Systems para Produtos Complexos e Multiplataforma](fase-1-desenvolvimento-web/04-design-system/aula-02-produtos-complexos-e-multiplataforma.md)
+- [x] [Aula 03 - Design Systems no Figma: Criação e Gerenciamento](fase-1-desenvolvimento-web/04-design-system/aula-03-figma.md)
+- [x] [Aula 04 - Design Systems e a Colaboração entre Designers, PMs e Desenvolvedores](fase-1-desenvolvimento-web/04-design-system/aula-04-colaboracao.md)
+- [x] [Aula 05 - Documentação e Governança em Design Systems](fase-1-desenvolvimento-web/04-design-system/aula-05-documentacao-e-governanca.md)
+- [x] [Aula 06 - Medindo o Sucesso de um Design System](fase-1-desenvolvimento-web/04-design-system/aula-06-metricas.md)
+- [x] [Aula 07 - Design Tokens na Prática](fase-1-desenvolvimento-web/04-design-system/aula-07-design-tokens.md)
 
 ### Fundamentos Essenciais do Next.js
 
@@ -54,8 +54,8 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 - [ ] Aula 03 - Roteamento no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596104&c=16369))
 - [ ] Aula 04 - Renderização no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596105&c=16369))
 - [ ] Aula 05 - Trabalhando com Layouts ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596106&c=16369))
-- [ ] Aula 06 - Estilização de Projetos ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596107&c=16369))
-- [ ] Aula 07 - Otimização de Imagens ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596108&c=16369))
+- [x] [Aula 06 - Estilização de Projetos](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-06-estilizacao.md)
+- [x] [Aula 07 - Otimização de Imagens](fase-1-desenvolvimento-web/05-fundamentos-nextjs/aula-07-otimizacao-de-imagens.md)
 - [ ] Aula 08 - Data Fetching no Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596109&c=16369))
 
 ## Fase 2 - Frameworks e Microfrontends
