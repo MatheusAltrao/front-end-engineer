@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 6 de 139 conteúdos anotados.
+**Progresso:** 13 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -29,13 +29,13 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### TypeScript Avançado
 
-- [ ] Aula 1 - Tipagem Avançada ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596072&c=16369))
-- [ ] Aula 2 - POO (Programação Orientada a Objetos) ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596073&c=16369))
-- [ ] Aula 3 - Interfaces e Generics ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596074&c=16369))
-- [ ] Aula 4 - Inversão de Controle e Injeção de Dependência ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596075&c=16369))
-- [ ] Aula 5 - Princípios do SOLID ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596076&c=16369))
-- [ ] Aula 6 - Metaprogramação ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596077&c=16369))
-- [ ] Aula 7 - Programação funcional em TypeScript ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=596078&c=16369))
+- [x] [Aula 1 - Tipagem Avançada](fase-1-desenvolvimento-web/03-typescript-avancado/aula-01-tipagem-avancada.md)
+- [x] [Aula 2 - POO (Programação Orientada a Objetos)](fase-1-desenvolvimento-web/03-typescript-avancado/aula-02-poo.md)
+- [x] [Aula 3 - Interfaces e Generics](fase-1-desenvolvimento-web/03-typescript-avancado/aula-03-interfaces-e-generics.md)
+- [x] [Aula 4 - Inversão de Controle e Injeção de Dependência](fase-1-desenvolvimento-web/03-typescript-avancado/aula-04-inversao-de-controle-e-injecao-de-dependencia.md)
+- [x] [Aula 5 - Princípios do SOLID](fase-1-desenvolvimento-web/03-typescript-avancado/aula-05-solid.md)
+- [x] [Aula 6 - Metaprogramação](fase-1-desenvolvimento-web/03-typescript-avancado/aula-06-metaprogramacao.md)
+- [x] [Aula 7 - Programação funcional em TypeScript](fase-1-desenvolvimento-web/03-typescript-avancado/aula-07-programacao-funcional.md)
 
 ### Design System
 

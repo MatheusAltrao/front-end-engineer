@@ -29,7 +29,7 @@ Sem suporte nativo na época da aula, dependem de transpilação. TypeScript é 
 ```ts
 function log(_alvo: object, chave: string, descritor: PropertyDescriptor) {
   const original = descritor.value;
-  descritor.value = function (...args: unknown[]) {
+  descritor.value = function (this: unknown, ...args: unknown[]) {
     console.log(`${chave} chamado`, args);
     return original.apply(this, args);
   };
