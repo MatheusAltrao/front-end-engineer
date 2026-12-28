@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 33 de 139 conteúdos anotados.
+**Progresso:** 39 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -68,15 +68,15 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 - [x] [Aula 1 - Introdução ao Docker](fase-2-frameworks-e-microfrontends/02-docker/aula-01-introducao-ao-docker.md)
 - [x] [Aula 2 - Gerenciamento de Contêineres](fase-2-frameworks-e-microfrontends/02-docker/aula-02-gerenciamento-de-conteineres.md)
-- [ ] Aula 3 - Orquestração de Contêineres ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613019&c=16562))
-- [ ] Aula 4 - Melhores Práticas e Solução de Problemas ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613020&c=16562))
+- [x] [Aula 3 - Orquestração de Contêineres](fase-2-frameworks-e-microfrontends/02-docker/aula-03-orquestracao-com-compose.md)
+- [x] [Aula 4 - Melhores Práticas e Solução de Problemas](fase-2-frameworks-e-microfrontends/02-docker/aula-04-boas-praticas-e-problemas.md)
 
 ### Desenvolvimento Frontend em Ambientes Cloud
 
-- [ ] Aula 1 - Fundamentos de Cloud para Frontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613026&c=16562))
-- [ ] Aula 2 - Deploy de Aplicações Estáticas com AWS ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613027&c=16562))
-- [ ] Aula 3 - Aplicações em Cloud com React e Next.js ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613028&c=16562))
-- [ ] Aula 4 - Melhores Práticas e Segurança em Cloud ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=613029&c=16562))
+- [x] [Aula 1 - Fundamentos de Cloud para Frontend](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-01-fundamentos-de-cloud.md)
+- [x] [Aula 2 - Deploy de Aplicações Estáticas com AWS](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-02-deploy-estatico-na-aws.md)
+- [x] [Aula 3 - Aplicações em Cloud com React e Next.js](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-03-react-e-nextjs-na-cloud.md)
+- [x] [Aula 4 - Melhores Práticas e Segurança em Cloud](fase-2-frameworks-e-microfrontends/03-frontend-em-cloud/aula-04-seguranca-e-boas-praticas.md)
 
 ### React Avançado
 

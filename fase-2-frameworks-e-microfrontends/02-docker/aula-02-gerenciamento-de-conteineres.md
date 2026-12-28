@@ -60,7 +60,20 @@ docker volume create dados
 docker run -d -e MYSQL_ROOT_PASSWORD=troque -v dados:/var/lib/mysql mysql:8
 ```
 
-O volume sobrevive ao container. O texto ensina o *container de dados*, padrão antigo; volumes nomeados fazem o mesmo de forma mais simples.
+O volume sobrevive ao container. O vídeo mostra também o *bind mount*, que liga uma pasta sua ao container:
+
+```bash
+docker run -it --mount type=bind,src="$(pwd)/disco1",dst=/disco1 fiap-react:1.0 sh
+```
+
+| Tipo | Onde fica | Bom para |
+|---|---|---|
+| Volume | Gerenciado pelo Docker (`docker volume ls`) | Dados de banco |
+| Bind mount | Uma pasta do seu computador | Editar código durante o desenvolvimento |
+
+> **Correção:** o vídeo trata o bind mount como forma antiga e fora de uso. Ele continua comum em desenvolvimento.
+
+O texto ensina o *container de dados*, padrão antigo; volumes nomeados fazem o mesmo de forma mais simples.
 
 ## Redes
 
@@ -78,6 +91,14 @@ docker run -d --name api --network app minha-api
 Em uma rede criada por você, os containers se acham pelo nome (`http://api:3000`).
 
 > **Correção importante:** o vídeo diz que a rede `host` não sai para a internet e recomenda usá-la para isolar um banco. É o **contrário**: ela remove o isolamento, e a porta do banco fica aberta na rede do host. Para isolar, use uma rede própria e não publique a porta, ou crie com `--internal`.
+
+Para mudar a rede de um container existente: `docker network connect app NOME` e `docker network disconnect bridge NOME`.
+
+## Diagnóstico
+
+1. `docker logs -f NOME`: erros e respostas em tempo real (no vídeo, um 404 revela uma rota inexistente).
+2. `docker top NOME`: processos dentro do container.
+3. `docker stats`: CPU e memória sob carga.
 
 ## Tags e registries
 

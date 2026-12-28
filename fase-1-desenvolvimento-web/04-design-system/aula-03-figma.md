@@ -55,7 +55,14 @@ Usar os mesmos nomes dos dois lados elimina boa parte do ruído com design.
 - [Design Systems for Figma](https://www.designsystemsforfigma.com/): coleção de exemplos
 - [How Spotify's design system goes beyond platforms](https://www.designsystems.com/how-spotifys-design-system-goes-beyond-platforms/)
 
-*A parte final da transcrição do terceiro vídeo não foi consultada.*
+## Fechando o componente (final do vídeo 3)
+
+- **Trocar ícone por instância:** em *Properties*, exponha as propriedades das instâncias aninhadas.
+- **Mostrar ou esconder ícone:** crie uma propriedade booleana de visibilidade para o lado esquerdo e outra para o direito.
+- **Contraste:** o plugin *Contrast* testa um texto ou a página toda. Na aula, a cor da marca reprova e a saída é escurecer o **token**, não cada botão.
+- **Tema escuro:** com cores em variáveis, basta trocar o modo da coleção no quadro. Teste o contraste de novo em cada tema.
+
+O professor mira AA e trata AAA como desejável.
 
 ## Para revisar
 
