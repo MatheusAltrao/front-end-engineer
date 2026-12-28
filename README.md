@@ -4,7 +4,7 @@ Anotações de estudo por fase, disciplina e aula, feitas a partir das transcri�
 
 As notas são resumos em palavras próprias, não cópias das transcrições. Blocos marcados como **Correção** ou **Complemento** não vieram da aula: apontam erros do material ou acrescentam contexto.
 
-**Progresso:** 94 de 139 conteúdos anotados.
+**Progresso:** 119 de 139 conteúdos anotados.
 
 ## Onboard - Front-End Engineering
 
@@ -169,43 +169,43 @@ As notas são resumos em palavras próprias, não cópias das transcrições. Bl
 
 ### Welcome to Arquitetura e Segurança em Desenvolvimento Web e Mobile
 
-- [ ] Arquitetura e Segurança em Desenvolvimento Web e Mobile ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647968&c=17474))
+- [x] [Arquitetura e Segurança em Desenvolvimento Web e Mobile](fase-4-arquitetura-e-seguranca/01-boas-vindas.md)
 
 ### Princípios e Padrões de Arquitetura em Frontend
 
-- [ ] Aula 1 - Introdução às Arquiteturas de Software: Panorama das arquiteturas de software ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647971&c=17474))
-- [ ] Aula 2 - Explorando Padrões de Projeto em Front-end ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647972&c=17474))
-- [ ] Aula 3 - Componentização e Arquitetura Modular ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647973&c=17474))
-- [ ] Aula 4 - State Management Patterns ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647974&c=17474))
-- [ ] Aula 5 - Arquiteturas CSS para Aplicações Modernas ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647975&c=17474))
-- [ ] Aula 6 - Comparativo de Arquiteturas Frontend ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647976&c=17474))
+- [x] [Aula 1 - Introdução às Arquiteturas de Software: Panorama das arquiteturas de software](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-01-panorama-das-arquiteturas.md)
+- [x] [Aula 2 - Explorando Padrões de Projeto em Front-end](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-02-padroes-de-projeto.md)
+- [x] [Aula 3 - Componentização e Arquitetura Modular](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-03-componentizacao-e-modulos.md)
+- [x] [Aula 4 - State Management Patterns](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-04-gerenciamento-de-estado.md)
+- [x] [Aula 5 - Arquiteturas CSS para Aplicações Modernas](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-05-arquiteturas-css.md)
+- [x] [Aula 6 - Comparativo de Arquiteturas Frontend](fase-4-arquitetura-e-seguranca/02-principios-e-padroes/aula-06-comparativo.md)
 
 ### Arquiteturas Avançadas e Clean Architecture para Web
 
-- [ ] Aula 1 - Aprofundamento em Clean Architecture para Web ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647984&c=17474))
-- [ ] Aula 2 - Estratégias de Refatoração para Clean Architecture ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647985&c=17474))
-- [ ] Aula 3 - Introdução à Programação Reativa em Front-end ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647986&c=17474))
-- [ ] Aula 4 - Performance e Otimização de Aplicações Web ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647987&c=17474))
-- [ ] Aula 5 - Arquitetura web com cloud ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647988&c=17474))
-- [ ] Aula 6 - Arquiteturas Baseadas em GraphQL ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647989&c=17474))
+- [x] [Aula 1 - Aprofundamento em Clean Architecture para Web](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-01-clean-architecture.md)
+- [x] [Aula 2 - Estratégias de Refatoração para Clean Architecture](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-02-refatoracao.md)
+- [x] [Aula 3 - Introdução à Programação Reativa em Front-end](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-03-programacao-reativa.md)
+- [x] [Aula 4 - Performance e Otimização de Aplicações Web](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-04-performance.md)
+- [x] [Aula 5 - Arquitetura web com cloud](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-05-arquitetura-com-cloud.md)
+- [x] [Aula 6 - Arquiteturas Baseadas em GraphQL](fase-4-arquitetura-e-seguranca/03-clean-architecture-web/aula-06-graphql.md)
 
 ### Desenvolvendo Aplicações Mobile com Arquiteturas Modernas
 
-- [ ] Aula 1 - Estratégias de Arquitetura para Aplicações Multiplataforma ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647997&c=17474))
-- [ ] Aula 2 - Clean Architecture em Aplicações Mobile Nativas e Cross-Platform ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647998&c=17474))
-- [ ] Aula 3 - Padrões de Design e UX em Mobile ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647999&c=17474))
-- [ ] Aula 4 - Desempenho e Otimização em Mobile ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648000&c=17474))
-- [ ] Aula 5 - Segurança em Aplicações Mobile ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648001&c=17474))
+- [x] [Aula 1 - Estratégias de Arquitetura para Aplicações Multiplataforma](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-01-arquitetura-em-camadas.md)
+- [x] [Aula 2 - Clean Architecture em Aplicações Mobile Nativas e Cross-Platform](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-02-clean-architecture-mobile.md)
+- [x] [Aula 3 - Padrões de Design e UX em Mobile](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-03-padroes-e-ux-mobile.md)
+- [x] [Aula 4 - Desempenho e Otimização em Mobile](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-04-desempenho.md)
+- [x] [Aula 5 - Segurança em Aplicações Mobile](fase-4-arquitetura-e-seguranca/04-arquitetura-mobile/aula-05-seguranca-mobile.md)
 
 ### Desenvolvimento Seguro
 
-- [ ] Aula 1 - Princípios básicos na segurança da informação ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648008&c=17474))
-- [ ] Aula 2 - Codificação segura ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648009&c=17474))
-- [ ] Aula 3 - Aplicando codificação segura na autenticação ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648010&c=17474))
-- [ ] Aula 4 - OWASP e OWASP Top 10 ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648011&c=17474))
-- [ ] Aula 5 - Aplicando segurança nos servidores ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648012&c=17474))
-- [ ] Aula 6 - Padrões de segurança ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648013&c=17474))
-- [ ] Aula 7 - Verificando vulnerabilidade e melhorando no código ([aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=648014&c=17474))
+- [x] [Aula 1 - Princípios básicos na segurança da informação](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-01-principios.md)
+- [x] [Aula 2 - Codificação segura](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-02-codificacao-segura.md)
+- [x] [Aula 3 - Aplicando codificação segura na autenticação](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-03-autenticacao.md)
+- [x] [Aula 4 - OWASP e OWASP Top 10](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-04-owasp-top-10.md)
+- [x] [Aula 5 - Aplicando segurança nos servidores](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-05-seguranca-em-servidores.md)
+- [x] [Aula 6 - Padrões de segurança](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-06-padroes-de-seguranca.md)
+- [x] [Aula 7 - Verificando vulnerabilidade e melhorando no código](fase-4-arquitetura-e-seguranca/05-desenvolvimento-seguro/aula-07-verificacao-de-vulnerabilidades.md)
 
 ## Fase 5 - Qualidade e Deploy Ágil
 

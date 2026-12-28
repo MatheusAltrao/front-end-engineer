@@ -1,0 +1,49 @@
+# Aula 1 - Panorama das Arquiteturas de Software
+
+> Fase 4 · Princípios e Padrões de Arquitetura em Frontend · Prof. Vinicios Neves · 4 vídeos
+> [Abrir a aula](https://on.fiap.com.br/mod/conteudoshtml/view.php?id=647971&c=17474)
+
+## Em uma frase
+
+Arquitetura são as decisões **difíceis de mudar depois**; registre o porquê de cada uma.
+
+## Estilos
+
+| Estilo | Ideia | Atenção |
+|---|---|---|
+| Camadas | Cada camada usa só a de baixo | Mudança simples pode atravessar todas |
+| MVC | Modelo, tela e controle separados | No MVC tradicional, cada ação vai ao servidor |
+| Limpa / Hexagonal | Regra de negócio no centro, sem depender de framework | Mais arquivos e conversões |
+| Eventos | Partes reagem ao que aconteceu | Difícil seguir o fluxo |
+| Pipeline | Passos em sequência transformam o dado | Bom para importação e build |
+| Microsserviços | Serviços independentes | Custo de rede e operação |
+
+## Organizar uma SPA
+
+- Agrupe por **assunto** (`carrinho/`, `conta/`), não por tipo (`components/`, `hooks/`) quando o projeto crescer.
+- Cada assunto expõe só o necessário em um arquivo de entrada.
+- Separe quem busca de quem mostra.
+- Estado: primeiro no componente, depois na URL, por último global.
+
+```
+src/
+  features/
+    carrinho/   componentes, hooks, api, index.ts
+    conta/
+  shared/       botão, formatadores
+  app/          rotas, provedores
+```
+
+## BFF (back-end para o front-end)
+
+Uma camada no servidor feita para **uma** interface. Junta chamadas, corta campos e guarda chaves e tokens. No Next.js, route handlers e Server Components fazem esse papel.
+
+> **Atenção:** o texto sugere centralizar regra de negócio no BFF. Coloque ali só **adaptação para a tela**. Regra de negócio duplicada entre BFFs volta a ser o problema original.
+
+> **Complemento:** um microfrontend por microsserviço, como o texto propõe, raramente encaixa. Uma tela costuma usar vários serviços. Divida pelo que o **usuário** faz.
+
+## Para revisar
+
+1. O que torna uma decisão arquitetural?
+2. Quando agrupar por assunto?
+3. O que não deve ir no BFF?
